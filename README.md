@@ -19,6 +19,7 @@ uv pip install --target devsim_linux_2.12.0_abi3 devsim-2.12.0-cp39-abi3-manylin
 uv pip install numpy mkl
 chmod u+x devsim_linux_2.12.0_abi3/devsim_data/testing/rundifftest.py
 bash travis_tests.sh 2.12.0_abi3
+uv pip freeze > requirements.txt
 ```
 
 Trial run from a Python 3.15t environment:
@@ -31,3 +32,4 @@ chmod u+x devsim_linux_2.12.0_abi3t/devsim_data/testing/rundifftest.py
 bash travis_tests.sh 2.12.0_abi3t
 ```
 
+Note that numerical results are heavily dependent on the Intel MKL version so check the version saved in `requirements.txt` or `goldenresults/testing/info.out`.
