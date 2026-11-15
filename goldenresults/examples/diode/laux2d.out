@@ -85,16 +85,16 @@ Replacing Edge Model vdiff:Potential@n1 in region Bulk of material Silicon
 5 ElectricField_y:Potential@en1
 6 ElectricField_x:Potential@en2
 7 ElectricField_y:Potential@en2
-0.0
-[[ 2.78228812e-15 -2.65415139e+01]
- [ 3.11046122e-15 -2.65415139e+01]
+2.910439889092231e-09
+[[ 3.29444831e-15 -2.65415139e+01]
+ [ 3.68303112e-15 -2.65415139e+01]
  [ 0.00000000e+00 -2.65415139e+01]]
 [[ 2.78228812e-15 -2.65415139e+01]
  [ 3.11046122e-15 -2.65415139e+01]
  [ 0.00000000e+00 -2.65415139e+01]]
-[[0. 0.]
- [0. 0.]
- [0. 0.]]
+[[5.12160196e-16 0.00000000e+00]
+ [5.72569899e-16 0.00000000e+00]
+ [0.00000000e+00 0.00000000e+00]]
 0 ElectricField_node0_x
 1 ElectricField_node0_y
 2 ElectricField_node0_x:Potential@en0
@@ -103,7 +103,7 @@ Replacing Edge Model vdiff:Potential@n1 in region Bulk of material Silicon
 5 ElectricField_node0_y:Potential@en1
 6 ElectricField_node0_x:Potential@en2
 7 ElectricField_node0_y:Potential@en2
-0.0
+3.841718054786725e-09
 [[  0.         -26.54151391]
  [  0.         -26.54151391]
  [  0.         -26.54151391]]
@@ -121,16 +121,16 @@ Replacing Edge Model vdiff:Potential@n1 in region Bulk of material Silicon
 5 ElectricField_node1_y:Potential@en1
 6 ElectricField_node1_x:Potential@en2
 7 ElectricField_node1_y:Potential@en2
-0.0
-[[ 4.08677510e-15 -2.65415139e+01]
- [ 4.08677510e-15 -2.65415139e+01]
+3.841718054786725e-09
+[[ 4.83906367e-15 -2.65415139e+01]
+ [ 4.83906367e-15 -2.65415139e+01]
  [ 0.00000000e+00 -2.65415139e+01]]
 [[ 4.08677510e-15 -2.65415139e+01]
  [ 4.08677510e-15 -2.65415139e+01]
  [ 0.00000000e+00 -2.65415139e+01]]
-[[0. 0.]
- [0. 0.]
- [0. 0.]]
+[[7.52288566e-16 0.00000000e+00]
+ [7.52288566e-16 0.00000000e+00]
+ [0.00000000e+00 0.00000000e+00]]
 Replacing Triangle Edge Model scalar_efield in region Bulk of material Silicon
 Replacing Triangle Edge Model scalar_efield_n0 in region Bulk of material Silicon
 Replacing Triangle Edge Model scalar_efield_n1 in region Bulk of material Silicon
@@ -147,16 +147,16 @@ Replacing Triangle Edge Model sy in region Bulk of material Silicon
 5 ElectronCurrent_y:Potential@en1
 6 ElectronCurrent_x:Potential@en2
 7 ElectronCurrent_y:Potential@en2
-0.0
-[[-4.32882445e-19  1.20454936e-02]
- [-4.83941274e-19  1.20454936e-02]
- [ 0.00000000e+00  1.20454936e-02]]
-[[-4.32882445e-19  1.20454936e-02]
- [-4.83941274e-19  1.20454936e-02]
- [ 0.00000000e+00  1.20454936e-02]]
-[[0. 0.]
- [0. 0.]
- [0. 0.]]
+1.4528632319432688e-07
+[[1.60861734e-18 1.20454936e-02]
+ [1.79835504e-18 1.20454936e-02]
+ [0.00000000e+00 1.20454936e-02]]
+[[8.19733665e-19 1.20454936e-02]
+ [9.16421903e-19 1.20454936e-02]
+ [0.00000000e+00 1.20454936e-02]]
+[[ 7.88883676e-19 -1.73472348e-18]
+ [ 8.81933134e-19  0.00000000e+00]
+ [ 0.00000000e+00  0.00000000e+00]]
 0 ElectronCurrent_node0_x
 1 ElectronCurrent_node0_y
 2 ElectronCurrent_node0_x:Potential@en0
@@ -165,16 +165,16 @@ Replacing Triangle Edge Model sy in region Bulk of material Silicon
 5 ElectronCurrent_node0_y:Potential@en1
 6 ElectronCurrent_node0_x:Potential@en2
 7 ElectronCurrent_node0_y:Potential@en2
-0.0
+2.160668383516251e-07
 [[0.         0.01204549]
  [0.         0.01204549]
  [0.         0.01204549]]
 [[0.         0.01204549]
  [0.         0.01204549]
  [0.         0.01204549]]
-[[0. 0.]
- [0. 0.]
- [0. 0.]]
+[[ 0.00000000e+00 -1.73472348e-18]
+ [ 0.00000000e+00  0.00000000e+00]
+ [ 0.00000000e+00  0.00000000e+00]]
 0 ElectronCurrent_node1_x
 1 ElectronCurrent_node1_y
 2 ElectronCurrent_node1_x:Potential@en0
@@ -183,13 +183,13 @@ Replacing Triangle Edge Model sy in region Bulk of material Silicon
 5 ElectronCurrent_node1_y:Potential@en1
 6 ElectronCurrent_node1_x:Potential@en2
 7 ElectronCurrent_node1_y:Potential@en2
-0.0
-[[-6.35841122e-19  1.20454936e-02]
- [-6.35841122e-19  1.20454936e-02]
- [ 0.00000000e+00  1.20454936e-02]]
-[[-6.35841122e-19  1.20454936e-02]
- [-6.35841122e-19  1.20454936e-02]
- [ 0.00000000e+00  1.20454936e-02]]
-[[0. 0.]
- [0. 0.]
- [0. 0.]]
+2.160668383516251e-07
+[[2.36282406e-18 1.20454936e-02]
+ [2.36282406e-18 1.20454936e-02]
+ [0.00000000e+00 1.20454936e-02]]
+[[1.20406909e-18 1.20454936e-02]
+ [1.20406909e-18 1.20454936e-02]
+ [0.00000000e+00 1.20454936e-02]]
+[[ 1.15875496e-18  0.00000000e+00]
+ [ 1.15875496e-18  0.00000000e+00]
+ [ 0.00000000e+00 -1.73472348e-18]]

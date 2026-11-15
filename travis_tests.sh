@@ -17,6 +17,7 @@ export PYTHONHASHSEED=0
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 export PYTHONPATH="\${curdir}"/../${DEVSIM_LIB}
+export LD_LIBRARY_PATH=${VIRTUAL_ENV}/lib
 python "\$@"
 EOF
 chmod +x bin/devsim_py37

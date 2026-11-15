@@ -84,27 +84,27 @@ Iteration: 13
     Region: "MyRegion"	RelError: 1.28496e-07	AbsError: 5.25536e-11
       Equation: "PotentialEquation"	RelError: 1.28496e-07	AbsError: 5.25536e-11
 Iteration: 14
-  Device: "MyDevice"	RelError: 5.14327e-13	AbsError: 9.87986e-17
-    Region: "MyRegion"	RelError: 5.14327e-13	AbsError: 9.87986e-17
-      Equation: "PotentialEquation"	RelError: 5.14327e-13	AbsError: 9.87986e-17
+  Device: "MyDevice"	RelError: 4.78276e-13	AbsError: 8.83289e-17
+    Region: "MyRegion"	RelError: 4.78276e-13	AbsError: 8.83289e-17
+      Equation: "PotentialEquation"	RelError: 4.78276e-13	AbsError: 8.83289e-17
 Warning: Replacing equation with equation of the same name.
 Region: MyRegion, Equation: PotentialEquation, Variable: Potential
 number of equations 1485
 Iteration: 0
-  Device: "MyDevice"	RelError: 2.81865e-13	AbsError: 1.02400e+04
-    Region: "MyRegion"	RelError: 2.81865e-13	AbsError: 1.02400e+04
-      Equation: "ElectronContinuityEquation"	RelError: 8.94586e-15	AbsError: 5.12000e+03
-      Equation: "HoleContinuityEquation"	RelError: 9.87948e-15	AbsError: 5.12000e+03
-      Equation: "PotentialEquation"	RelError: 2.63040e-13	AbsError: 1.37021e-16
+  Device: "MyDevice"	RelError: 2.65284e-13	AbsError: 1.02400e+04
+    Region: "MyRegion"	RelError: 2.65284e-13	AbsError: 1.02400e+04
+      Equation: "ElectronContinuityEquation"	RelError: 1.01885e-14	AbsError: 5.12000e+03
+      Equation: "HoleContinuityEquation"	RelError: 9.64549e-15	AbsError: 5.12000e+03
+      Equation: "PotentialEquation"	RelError: 2.45450e-13	AbsError: 1.38130e-16
 number of equations 1485
 Iteration: 0
-  Device: "MyDevice"	RelError: 2.40592e-13	AbsError: 2.07995e+02
-    Region: "MyRegion"	RelError: 2.40592e-13	AbsError: 2.07995e+02
-      Equation: "ElectronContinuityEquation"	RelError: 4.63329e-15	AbsError: 1.12178e+02
-      Equation: "HoleContinuityEquation"	RelError: 3.68267e-15	AbsError: 9.58179e+01
-      Equation: "PotentialEquation"	RelError: 2.32276e-13	AbsError: 5.37211e-17
-top	0.0	-1.4742756554886335e-30	6.451088526750008e-16	6.451088526749993e-16
-bot	0.0	1.8458157505893387e-15	2.2617472485891956e-30	1.845815750589341e-15
+  Device: "MyDevice"	RelError: 2.58042e-13	AbsError: 1.94062e+02
+    Region: "MyRegion"	RelError: 2.58042e-13	AbsError: 1.94062e+02
+      Equation: "ElectronContinuityEquation"	RelError: 4.13927e-15	AbsError: 1.12331e+02
+      Equation: "HoleContinuityEquation"	RelError: 3.64913e-15	AbsError: 8.17307e+01
+      Equation: "PotentialEquation"	RelError: 2.50253e-13	AbsError: 4.90848e-17
+top	0.0	-1.5553930059653005e-30	6.451088526750008e-16	6.451088526749992e-16
+bot	0.0	1.8458157505893387e-15	2.5325745412182873e-30	1.845815750589341e-15
 number of equations 1485
 Iteration: 0
   Device: "MyDevice"	RelError: 3.35500e+01	AbsError: 2.04061e+17
@@ -143,13 +143,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 7.97609e-06	AbsError: 1.88139e+11
       Equation: "PotentialEquation"	RelError: 5.30237e-05	AbsError: 7.13412e-09
 Iteration: 6
-  Device: "MyDevice"	RelError: 1.16177e-11	AbsError: 3.61123e+03
-    Region: "MyRegion"	RelError: 1.16177e-11	AbsError: 3.61123e+03
-      Equation: "ElectronContinuityEquation"	RelError: 7.93596e-12	AbsError: 5.02408e+02
-      Equation: "HoleContinuityEquation"	RelError: 9.85612e-13	AbsError: 3.10882e+03
-      Equation: "PotentialEquation"	RelError: 2.69610e-12	AbsError: 3.09825e-16
-top	0.1	1.0090126513594415e-14	1.4902014496792506e-14	2.499214101038692e-14
-bot	0.0	-9.37895268141335e-15	-1.4046793026714924e-14	-2.342574570812827e-14
+  Device: "MyDevice"	RelError: 1.17045e-11	AbsError: 3.51258e+03
+    Region: "MyRegion"	RelError: 1.17045e-11	AbsError: 3.51258e+03
+      Equation: "ElectronContinuityEquation"	RelError: 7.93243e-12	AbsError: 4.63544e+02
+      Equation: "HoleContinuityEquation"	RelError: 9.85171e-13	AbsError: 3.04904e+03
+      Equation: "PotentialEquation"	RelError: 2.78688e-12	AbsError: 3.14361e-16
+top	0.1	1.0090126513594414e-14	1.4902014496792506e-14	2.499214101038692e-14
+bot	0.0	-9.37895268141335e-15	-1.4046793026714922e-14	-2.342574570812827e-14
 number of equations 1485
 Iteration: 0
   Device: "MyDevice"	RelError: 8.90547e+00	AbsError: 2.17497e+17
@@ -188,13 +188,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 5.28495e-06	AbsError: 1.23411e+11
       Equation: "PotentialEquation"	RelError: 2.23987e-06	AbsError: 4.15545e-09
 Iteration: 6
-  Device: "MyDevice"	RelError: 5.06777e-12	AbsError: 2.06409e+03
-    Region: "MyRegion"	RelError: 5.06777e-12	AbsError: 2.06409e+03
-      Equation: "ElectronContinuityEquation"	RelError: 4.57155e-12	AbsError: 2.79763e+02
-      Equation: "HoleContinuityEquation"	RelError: 3.95762e-13	AbsError: 1.78433e+03
-      Equation: "PotentialEquation"	RelError: 1.00458e-13	AbsError: 1.51671e-16
-top	0.2	4.734773785462518e-13	6.563139688959978e-13	1.1297913474422497e-12
-bot	0.0	-4.795472704589344e-13	-6.481225904139338e-13	-1.1276698608728682e-12
+  Device: "MyDevice"	RelError: 5.05558e-12	AbsError: 2.01233e+03
+    Region: "MyRegion"	RelError: 5.05558e-12	AbsError: 2.01233e+03
+      Equation: "ElectronContinuityEquation"	RelError: 4.57040e-12	AbsError: 2.83907e+02
+      Equation: "HoleContinuityEquation"	RelError: 3.94472e-13	AbsError: 1.72842e+03
+      Equation: "PotentialEquation"	RelError: 9.07083e-14	AbsError: 1.38436e-16
+top	0.2	4.734773785462517e-13	6.563139688959978e-13	1.1297913474422495e-12
+bot	0.0	-4.795472704589344e-13	-6.481225904139335e-13	-1.127669860872868e-12
 number of equations 1485
 Iteration: 0
   Device: "MyDevice"	RelError: 5.62852e+00	AbsError: 2.18416e+17
@@ -233,13 +233,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 3.07887e-06	AbsError: 6.94119e+10
       Equation: "PotentialEquation"	RelError: 1.52433e-07	AbsError: 2.05013e-09
 Iteration: 6
-  Device: "MyDevice"	RelError: 2.36718e-12	AbsError: 1.46511e+03
-    Region: "MyRegion"	RelError: 2.36718e-12	AbsError: 1.46511e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.23584e-12	AbsError: 4.08268e+02
-      Equation: "HoleContinuityEquation"	RelError: 1.19999e-13	AbsError: 1.05684e+03
-      Equation: "PotentialEquation"	RelError: 1.13377e-14	AbsError: 1.45377e-16
-top	0.30000000000000004	2.177083702998855e-11	2.9348005014512935e-11	5.111884204450148e-11
-bot	0.0	-2.1839293118841053e-11	-2.9274627611746496e-11	-5.1113920730587546e-11
+  Device: "MyDevice"	RelError: 2.36646e-12	AbsError: 1.51912e+03
+    Region: "MyRegion"	RelError: 2.36646e-12	AbsError: 1.51912e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.23550e-12	AbsError: 4.31463e+02
+      Equation: "HoleContinuityEquation"	RelError: 1.20014e-13	AbsError: 1.08766e+03
+      Equation: "PotentialEquation"	RelError: 1.09378e-14	AbsError: 1.37856e-16
+top	0.30000000000000004	2.1770837029988565e-11	2.9348005014512935e-11	5.11188420445015e-11
+bot	0.0	-2.1839293118841053e-11	-2.9274627611746516e-11	-5.111392073058757e-11
 number of equations 1485
 Iteration: 0
   Device: "MyDevice"	RelError: 4.01193e+00	AbsError: 2.50983e+17
@@ -278,12 +278,12 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 4.40968e-06	AbsError: 1.32517e+11
       Equation: "PotentialEquation"	RelError: 2.90049e-07	AbsError: 2.79870e-09
 Iteration: 6
-  Device: "MyDevice"	RelError: 2.67494e-12	AbsError: 1.90540e+03
-    Region: "MyRegion"	RelError: 2.67494e-12	AbsError: 1.90540e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.41869e-12	AbsError: 2.07405e+02
-      Equation: "HoleContinuityEquation"	RelError: 2.47486e-13	AbsError: 1.69799e+03
-      Equation: "PotentialEquation"	RelError: 8.76135e-15	AbsError: 8.83615e-17
-top	0.4	1.0003002857039395e-09	1.3202885670009165e-09	2.320588852704856e-09
+  Device: "MyDevice"	RelError: 2.67521e-12	AbsError: 1.93530e+03
+    Region: "MyRegion"	RelError: 2.67521e-12	AbsError: 1.93530e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.41847e-12	AbsError: 2.27087e+02
+      Equation: "HoleContinuityEquation"	RelError: 2.48076e-13	AbsError: 1.70821e+03
+      Equation: "PotentialEquation"	RelError: 8.66601e-15	AbsError: 9.42324e-17
+top	0.4	1.0003002857039393e-09	1.3202885670009165e-09	2.320588852704856e-09
 bot	0.0	-1.0008544445743649e-09	-1.319730352690415e-09	-2.32058479726478e-09
 number of equations 1485
 Iteration: 0
@@ -323,13 +323,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 2.55576e-06	AbsError: 8.12026e+10
       Equation: "PotentialEquation"	RelError: 5.30477e-08	AbsError: 1.48938e-09
 Iteration: 6
-  Device: "MyDevice"	RelError: 2.29471e-12	AbsError: 1.21602e+03
-    Region: "MyRegion"	RelError: 2.29471e-12	AbsError: 1.21602e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.21337e-12	AbsError: 1.89112e+02
-      Equation: "HoleContinuityEquation"	RelError: 8.07162e-14	AbsError: 1.02691e+03
-      Equation: "PotentialEquation"	RelError: 6.31985e-16	AbsError: 7.87558e-17
-top	0.5	4.592247962966215e-08	5.93574361231845e-08	1.0527991575284665e-07
-bot	0.0	-4.592689854483539e-08	-5.9353014943288024e-08	-1.0527991348812341e-07
+  Device: "MyDevice"	RelError: 2.29547e-12	AbsError: 1.29629e+03
+    Region: "MyRegion"	RelError: 2.29547e-12	AbsError: 1.29629e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.21371e-12	AbsError: 2.06705e+02
+      Equation: "HoleContinuityEquation"	RelError: 8.11629e-14	AbsError: 1.08958e+03
+      Equation: "PotentialEquation"	RelError: 6.02777e-16	AbsError: 9.01780e-17
+top	0.5	4.592247962966216e-08	5.93574361231845e-08	1.0527991575284665e-07
+bot	0.0	-4.592689854483539e-08	-5.935301494328803e-08	-1.0527991348812341e-07
 number of equations 1485
 Iteration: 0
   Device: "MyDevice"	RelError: 2.86315e+00	AbsError: 2.93223e+19
@@ -350,10 +350,10 @@ Iteration: 2
       Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.27815e+20
       Equation: "PotentialEquation"	RelError: 3.16413e-01	AbsError: 1.52160e-01
 Iteration: 3
-  Device: "MyDevice"	RelError: 4.62324e+04	AbsError: 3.85834e+20
-    Region: "MyRegion"	RelError: 4.62324e+04	AbsError: 3.85834e+20
+  Device: "MyDevice"	RelError: 4.62319e+04	AbsError: 3.85834e+20
+    Region: "MyRegion"	RelError: 4.62319e+04	AbsError: 3.85834e+20
       Equation: "ElectronContinuityEquation"	RelError: 9.99968e+02	AbsError: 1.99066e+20
-      Equation: "HoleContinuityEquation"	RelError: 4.52322e+04	AbsError: 1.86768e+20
+      Equation: "HoleContinuityEquation"	RelError: 4.52317e+04	AbsError: 1.86768e+20
       Equation: "PotentialEquation"	RelError: 2.39843e-01	AbsError: 1.51729e-01
 Iteration: 4
   Device: "MyDevice"	RelError: 1.99824e+03	AbsError: 1.64927e+20
@@ -374,143 +374,143 @@ Iteration: 6
       Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.54661e+19
       Equation: "PotentialEquation"	RelError: 1.46829e-01	AbsError: 1.50400e-01
 Iteration: 7
-  Device: "MyDevice"	RelError: 2.28587e+00	AbsError: 3.55387e+21
-    Region: "MyRegion"	RelError: 2.28587e+00	AbsError: 3.55387e+21
-      Equation: "ElectronContinuityEquation"	RelError: 1.00000e+00	AbsError: 1.73299e+21
-      Equation: "HoleContinuityEquation"	RelError: 1.00000e+00	AbsError: 1.82089e+21
+  Device: "MyDevice"	RelError: 2.28587e+00	AbsError: 3.55386e+21
+    Region: "MyRegion"	RelError: 2.28587e+00	AbsError: 3.55386e+21
+      Equation: "ElectronContinuityEquation"	RelError: 1.00000e+00	AbsError: 1.73298e+21
+      Equation: "HoleContinuityEquation"	RelError: 1.00000e+00	AbsError: 1.82088e+21
       Equation: "PotentialEquation"	RelError: 2.85870e-01	AbsError: 2.10134e-01
 Iteration: 8
-  Device: "MyDevice"	RelError: 1.99818e+03	AbsError: 1.39043e+22
-    Region: "MyRegion"	RelError: 1.99818e+03	AbsError: 1.39043e+22
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.82594e+21
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.07832e+21
+  Device: "MyDevice"	RelError: 1.99818e+03	AbsError: 1.39044e+22
+    Region: "MyRegion"	RelError: 1.99818e+03	AbsError: 1.39044e+22
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.82600e+21
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.07838e+21
       Equation: "PotentialEquation"	RelError: 1.82947e-01	AbsError: 1.58119e-01
 Iteration: 9
-  Device: "MyDevice"	RelError: 5.45620e+04	AbsError: 1.41311e+22
-    Region: "MyRegion"	RelError: 5.45620e+04	AbsError: 1.41311e+22
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.97708e+21
-      Equation: "HoleContinuityEquation"	RelError: 5.35629e+04	AbsError: 7.15399e+21
+  Device: "MyDevice"	RelError: 5.44238e+04	AbsError: 1.41312e+22
+    Region: "MyRegion"	RelError: 5.44238e+04	AbsError: 1.41312e+22
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.97713e+21
+      Equation: "HoleContinuityEquation"	RelError: 5.34246e+04	AbsError: 7.15405e+21
       Equation: "PotentialEquation"	RelError: 1.39044e-01	AbsError: 1.49011e-01
 Iteration: 10
-  Device: "MyDevice"	RelError: 1.99812e+03	AbsError: 2.59746e+20
-    Region: "MyRegion"	RelError: 1.99812e+03	AbsError: 2.59746e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.67146e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.25996e+19
+  Device: "MyDevice"	RelError: 1.99812e+03	AbsError: 2.59751e+20
+    Region: "MyRegion"	RelError: 1.99812e+03	AbsError: 2.59751e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.67149e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.26022e+19
       Equation: "PotentialEquation"	RelError: 1.19430e-01	AbsError: 1.48533e-01
 Iteration: 11
-  Device: "MyDevice"	RelError: 1.99811e+03	AbsError: 1.68196e+20
-    Region: "MyRegion"	RelError: 1.99811e+03	AbsError: 1.68196e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.36136e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.45826e+19
+  Device: "MyDevice"	RelError: 1.99811e+03	AbsError: 1.68194e+20
+    Region: "MyRegion"	RelError: 1.99811e+03	AbsError: 1.68194e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.36124e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.45819e+19
       Equation: "PotentialEquation"	RelError: 1.07977e-01	AbsError: 1.48049e-01
 Iteration: 12
-  Device: "MyDevice"	RelError: 1.99810e+03	AbsError: 1.18649e+20
-    Region: "MyRegion"	RelError: 1.99810e+03	AbsError: 1.18649e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.99861e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.86625e+19
-      Equation: "PotentialEquation"	RelError: 1.04903e-01	AbsError: 1.47557e-01
+  Device: "MyDevice"	RelError: 1.99810e+03	AbsError: 1.18647e+20
+    Region: "MyRegion"	RelError: 1.99810e+03	AbsError: 1.18647e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.99947e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.86522e+19
+      Equation: "PotentialEquation"	RelError: 1.04902e-01	AbsError: 1.47557e-01
 Iteration: 13
-  Device: "MyDevice"	RelError: 1.99812e+03	AbsError: 1.40826e+20
-    Region: "MyRegion"	RelError: 1.99812e+03	AbsError: 1.40826e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.22019e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.86245e+19
-      Equation: "PotentialEquation"	RelError: 1.15372e-01	AbsError: 1.74602e-01
+  Device: "MyDevice"	RelError: 1.99812e+03	AbsError: 1.40812e+20
+    Region: "MyRegion"	RelError: 1.99812e+03	AbsError: 1.40812e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.21979e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.86143e+19
+      Equation: "PotentialEquation"	RelError: 1.15376e-01	AbsError: 1.74608e-01
 Iteration: 14
-  Device: "MyDevice"	RelError: 1.99811e+03	AbsError: 4.71186e+20
-    Region: "MyRegion"	RelError: 1.99811e+03	AbsError: 4.71186e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.50999e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.20187e+20
-      Equation: "PotentialEquation"	RelError: 1.06617e-01	AbsError: 1.48605e-01
+  Device: "MyDevice"	RelError: 1.99811e+03	AbsError: 4.71230e+20
+    Region: "MyRegion"	RelError: 1.99811e+03	AbsError: 4.71230e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.51033e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.20197e+20
+      Equation: "PotentialEquation"	RelError: 1.06618e-01	AbsError: 1.48605e-01
 Iteration: 15
-  Device: "MyDevice"	RelError: 1.99808e+03	AbsError: 4.70769e+20
-    Region: "MyRegion"	RelError: 1.99808e+03	AbsError: 4.70769e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.50887e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.19882e+20
-      Equation: "PotentialEquation"	RelError: 8.35129e-02	AbsError: 1.46033e-01
+  Device: "MyDevice"	RelError: 1.99808e+03	AbsError: 4.70813e+20
+    Region: "MyRegion"	RelError: 1.99808e+03	AbsError: 4.70813e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.50921e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.19892e+20
+      Equation: "PotentialEquation"	RelError: 8.35099e-02	AbsError: 1.46033e-01
 Iteration: 16
-  Device: "MyDevice"	RelError: 1.99810e+03	AbsError: 4.80263e+20
-    Region: "MyRegion"	RelError: 1.99810e+03	AbsError: 4.80263e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.72031e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.08232e+20
-      Equation: "PotentialEquation"	RelError: 9.60669e-02	AbsError: 1.77534e-01
+  Device: "MyDevice"	RelError: 1.99810e+03	AbsError: 4.79883e+20
+    Region: "MyRegion"	RelError: 1.99810e+03	AbsError: 4.79883e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.71712e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.08171e+20
+      Equation: "PotentialEquation"	RelError: 9.60648e-02	AbsError: 1.77475e-01
 Iteration: 17
-  Device: "MyDevice"	RelError: 2.98800e+03	AbsError: 4.51471e+20
-    Region: "MyRegion"	RelError: 2.98800e+03	AbsError: 4.51471e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.62760e+20
-      Equation: "HoleContinuityEquation"	RelError: 1.98892e+03	AbsError: 2.88711e+20
-      Equation: "PotentialEquation"	RelError: 7.82867e-02	AbsError: 1.44974e-01
+  Device: "MyDevice"	RelError: 3.02798e+03	AbsError: 4.51026e+20
+    Region: "MyRegion"	RelError: 3.02798e+03	AbsError: 4.51026e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.62346e+20
+      Equation: "HoleContinuityEquation"	RelError: 2.02890e+03	AbsError: 2.88681e+20
+      Equation: "PotentialEquation"	RelError: 7.82844e-02	AbsError: 1.44974e-01
 Iteration: 18
-  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 2.74513e+20
-    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 2.74513e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.34529e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.39985e+20
-      Equation: "PotentialEquation"	RelError: 6.18612e-02	AbsError: 1.44579e-01
+  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 2.72310e+20
+    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 2.72310e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.33395e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.38915e+20
+      Equation: "PotentialEquation"	RelError: 6.18859e-02	AbsError: 1.44488e-01
 Iteration: 19
-  Device: "MyDevice"	RelError: 1.99808e+03	AbsError: 1.04388e+21
-    Region: "MyRegion"	RelError: 1.99808e+03	AbsError: 1.04388e+21
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.25035e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.18850e+20
-      Equation: "PotentialEquation"	RelError: 8.07921e-02	AbsError: 1.80294e-01
+  Device: "MyDevice"	RelError: 1.99808e+03	AbsError: 1.00107e+21
+    Region: "MyRegion"	RelError: 1.99808e+03	AbsError: 1.00107e+21
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.08696e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 5.92373e+20
+      Equation: "PotentialEquation"	RelError: 8.00951e-02	AbsError: 1.79846e-01
 Iteration: 20
-  Device: "MyDevice"	RelError: 1.99807e+03	AbsError: 1.04083e+21
-    Region: "MyRegion"	RelError: 1.99807e+03	AbsError: 1.04083e+21
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.23626e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.17204e+20
-      Equation: "PotentialEquation"	RelError: 6.66668e-02	AbsError: 1.43315e-01
+  Device: "MyDevice"	RelError: 3.36010e+03	AbsError: 9.97780e+20
+    Region: "MyRegion"	RelError: 3.36010e+03	AbsError: 9.97780e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.07178e+20
+      Equation: "HoleContinuityEquation"	RelError: 2.36104e+03	AbsError: 5.90602e+20
+      Equation: "PotentialEquation"	RelError: 6.66450e-02	AbsError: 1.43315e-01
 Iteration: 21
-  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 4.42967e+19
-    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 4.42967e+19
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.19669e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.23298e+19
-      Equation: "PotentialEquation"	RelError: 5.77948e-02	AbsError: 1.42743e-01
+  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 6.45211e+19
+    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 6.45211e+19
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.25772e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 4.19438e+19
+      Equation: "PotentialEquation"	RelError: 5.86065e-02	AbsError: 1.42743e-01
 Iteration: 22
-  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 1.88425e+20
-    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 1.88425e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 8.54911e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.02934e+20
-      Equation: "PotentialEquation"	RelError: 5.80239e-02	AbsError: 1.42159e-01
+  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 1.81344e+20
+    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 1.81344e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 8.13620e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.99819e+19
+      Equation: "PotentialEquation"	RelError: 5.54803e-02	AbsError: 1.42159e-01
 Iteration: 23
-  Device: "MyDevice"	RelError: 1.99805e+03	AbsError: 1.88238e+20
-    Region: "MyRegion"	RelError: 1.99805e+03	AbsError: 1.88238e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 8.54070e+19
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.02831e+20
-      Equation: "PotentialEquation"	RelError: 5.07845e-02	AbsError: 1.41565e-01
+  Device: "MyDevice"	RelError: 2.61469e+03	AbsError: 1.81164e+20
+    Region: "MyRegion"	RelError: 2.61469e+03	AbsError: 1.81164e+20
+      Equation: "ElectronContinuityEquation"	RelError: 1.61564e+03	AbsError: 8.12822e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.98820e+19
+      Equation: "PotentialEquation"	RelError: 5.02727e-02	AbsError: 1.41565e-01
 Iteration: 24
-  Device: "MyDevice"	RelError: 1.00297e+03	AbsError: 4.58063e+20
-    Region: "MyRegion"	RelError: 1.00297e+03	AbsError: 4.58063e+20
-      Equation: "ElectronContinuityEquation"	RelError: 3.90440e+00	AbsError: 1.78292e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.79771e+20
-      Equation: "PotentialEquation"	RelError: 6.69163e-02	AbsError: 1.49926e-01
+  Device: "MyDevice"	RelError: 1.99807e+03	AbsError: 3.47981e+20
+    Region: "MyRegion"	RelError: 1.99807e+03	AbsError: 3.47981e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.36645e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.11336e+20
+      Equation: "PotentialEquation"	RelError: 6.89064e-02	AbsError: 1.43001e-01
 Iteration: 25
-  Device: "MyDevice"	RelError: 1.99807e+03	AbsError: 4.39005e+20
-    Region: "MyRegion"	RelError: 1.99807e+03	AbsError: 4.39005e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.59509e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.79496e+20
-      Equation: "PotentialEquation"	RelError: 6.70874e-02	AbsError: 1.40342e-01
+  Device: "MyDevice"	RelError: 3.12725e+03	AbsError: 3.43988e+20
+    Region: "MyRegion"	RelError: 3.12725e+03	AbsError: 3.43988e+20
+      Equation: "ElectronContinuityEquation"	RelError: 2.12818e+03	AbsError: 1.32864e+20
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 2.11125e+20
+      Equation: "PotentialEquation"	RelError: 6.24926e-02	AbsError: 1.40342e-01
 Iteration: 26
-  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 2.80674e+20
-    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 2.80674e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.17066e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.63608e+20
-      Equation: "PotentialEquation"	RelError: 5.98510e-02	AbsError: 1.39712e-01
+  Device: "MyDevice"	RelError: 1.99806e+03	AbsError: 1.73420e+20
+    Region: "MyRegion"	RelError: 1.99806e+03	AbsError: 1.73420e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.79948e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.54254e+19
+      Equation: "PotentialEquation"	RelError: 6.37462e-02	AbsError: 1.39712e-01
 Iteration: 27
-  Device: "MyDevice"	RelError: 4.44916e+03	AbsError: 6.02317e+19
-    Region: "MyRegion"	RelError: 4.44916e+03	AbsError: 6.02317e+19
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.06280e+19
-      Equation: "HoleContinuityEquation"	RelError: 3.45012e+03	AbsError: 2.96037e+19
-      Equation: "PotentialEquation"	RelError: 4.13144e-02	AbsError: 1.39070e-01
+  Device: "MyDevice"	RelError: 1.99804e+03	AbsError: 1.73361e+20
+    Region: "MyRegion"	RelError: 1.99804e+03	AbsError: 1.73361e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 7.79463e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 9.54149e+19
+      Equation: "PotentialEquation"	RelError: 4.33402e-02	AbsError: 1.39070e-01
 Iteration: 28
-  Device: "MyDevice"	RelError: 1.99805e+03	AbsError: 1.90192e+20
-    Region: "MyRegion"	RelError: 1.99805e+03	AbsError: 1.90192e+20
-      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.24834e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.53584e+19
-      Equation: "PotentialEquation"	RelError: 5.24749e-02	AbsError: 1.38414e-01
+  Device: "MyDevice"	RelError: 1.99804e+03	AbsError: 1.44020e+20
+    Region: "MyRegion"	RelError: 1.99804e+03	AbsError: 1.44020e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.60895e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.07930e+20
+      Equation: "PotentialEquation"	RelError: 4.23122e-02	AbsError: 1.38414e-01
 Iteration: 29
-  Device: "MyDevice"	RelError: 3.89365e+03	AbsError: 1.90002e+20
-    Region: "MyRegion"	RelError: 3.89365e+03	AbsError: 1.90002e+20
-      Equation: "ElectronContinuityEquation"	RelError: 2.89461e+03	AbsError: 1.24709e+20
-      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 6.52930e+19
-      Equation: "PotentialEquation"	RelError: 3.87523e-02	AbsError: 1.37744e-01
+  Device: "MyDevice"	RelError: 1.99803e+03	AbsError: 1.43954e+20
+    Region: "MyRegion"	RelError: 1.99803e+03	AbsError: 1.43954e+20
+      Equation: "ElectronContinuityEquation"	RelError: 9.99000e+02	AbsError: 3.61314e+19
+      Equation: "HoleContinuityEquation"	RelError: 9.99000e+02	AbsError: 1.07822e+20
+      Equation: "PotentialEquation"	RelError: 3.43703e-02	AbsError: 1.37744e-01
 False
 number of equations 1485
 Iteration: 0
@@ -550,31 +550,31 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 1.19669e-06	AbsError: 3.74706e+10
       Equation: "PotentialEquation"	RelError: 7.16379e-09	AbsError: 9.03487e-10
 Iteration: 6
-  Device: "MyDevice"	RelError: 1.12101e-12	AbsError: 5.11995e+02
-    Region: "MyRegion"	RelError: 1.12101e-12	AbsError: 5.11995e+02
-      Equation: "ElectronContinuityEquation"	RelError: 1.10333e-12	AbsError: 1.73537e+02
-      Equation: "HoleContinuityEquation"	RelError: 1.75112e-14	AbsError: 3.38458e+02
-      Equation: "PotentialEquation"	RelError: 1.67907e-16	AbsError: 4.78008e-17
+  Device: "MyDevice"	RelError: 1.12087e-12	AbsError: 4.66152e+02
+    Region: "MyRegion"	RelError: 1.12087e-12	AbsError: 4.66152e+02
+      Equation: "ElectronContinuityEquation"	RelError: 1.10396e-12	AbsError: 1.25842e+02
+      Equation: "HoleContinuityEquation"	RelError: 1.67284e-14	AbsError: 3.40310e+02
+      Equation: "PotentialEquation"	RelError: 1.81762e-16	AbsError: 4.74485e-17
 True
-{'converged': True, 'iterations': ({'devices': ({'absolute_error': 3.0865536280628026e+17, 'name': 'MyDevice', 'regions': ({'absolute_error': 3.0865536280628026e+17, 'equations': ({'absolute_error': 1.5563435204242954e+17, 'absolute_error_node': 428, 'name': 'ElectronContinuityEquation', 'relative_error': 0.794020539020446, 'relative_error_node': 428}, {'absolute_error': 1.530210107638507e+17, 'absolute_error_node': 68, 'name': 'HoleContinuityEquation', 'relative_error': 0.7918463822081527, 'relative_error_node': 68}, {'absolute_error': 0.04095424478373057, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.6389663516847635, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 2.2248332729133624}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 2.2248332729133624},), 'iteration': 0}, {'devices': ({'absolute_error': 5.921800387844868e+16, 'name': 'MyDevice', 'regions': ({'absolute_error': 5.921800387844868e+16, 'equations': ({'absolute_error': 3.123052656096367e+16, 'absolute_error_node': 406, 'name': 'ElectronContinuityEquation', 'relative_error': 0.6902198402054833, 'relative_error_node': 406}, {'absolute_error': 2.798747731748501e+16, 'absolute_error_node': 87, 'name': 'HoleContinuityEquation', 'relative_error': 0.7747480128043487, 'relative_error_node': 87}, {'absolute_error': 0.03076324067259818, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.32430914289253726, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 1.7892769959023693}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.7892769959023693},), 'iteration': 1}, {'devices': ({'absolute_error': 1.0444414241563038e+16, 'name': 'MyDevice', 'regions': ({'absolute_error': 1.0444414241563038e+16, 'equations': ({'absolute_error': 6114582654552954.0, 'absolute_error_node': 391, 'name': 'ElectronContinuityEquation', 'relative_error': 0.5124002988058757, 'relative_error_node': 391}, {'absolute_error': 4329831587010083.0, 'absolute_error_node': 98, 'name': 'HoleContinuityEquation', 'relative_error': 0.5033095367794596, 'relative_error_node': 98}, {'absolute_error': 0.025643698983790108, 'absolute_error_node': 65, 'name': 'PotentialEquation', 'relative_error': 0.19544988991562975, 'relative_error_node': 65}), 'name': 'MyRegion', 'relative_error': 1.211159725500965}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.211159725500965},), 'iteration': 2}, {'devices': ({'absolute_error': 713788538474804.0, 'name': 'MyDevice', 'regions': ({'absolute_error': 713788538474804.0, 'equations': ({'absolute_error': 33449662192930.81, 'absolute_error_node': 408, 'name': 'ElectronContinuityEquation', 'relative_error': 0.28449170819748115, 'relative_error_node': 408}, {'absolute_error': 680338876281873.1, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 0.07676589743833492, 'relative_error_node': 65}, {'absolute_error': 0.009165328848781353, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.0744299820890282, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 0.4356875877248443}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 0.4356875877248443},), 'iteration': 3}, {'devices': ({'absolute_error': 546265772451609.25, 'name': 'MyDevice', 'regions': ({'absolute_error': 546265772451609.25, 'equations': ({'absolute_error': 63325300978510.26, 'absolute_error_node': 407, 'name': 'ElectronContinuityEquation', 'relative_error': 0.08786143440902854, 'relative_error_node': 407}, {'absolute_error': 482940471473099.0, 'absolute_error_node': 55, 'name': 'HoleContinuityEquation', 'relative_error': 0.0016961376058378572, 'relative_error_node': 55}, {'absolute_error': 3.048266783700918e-05, 'absolute_error_node': 76, 'name': 'PotentialEquation', 'relative_error': 0.00021671151920395665, 'relative_error_node': 76}), 'name': 'MyRegion', 'relative_error': 0.08977428353407035}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 0.08977428353407035},), 'iteration': 4}, {'devices': ({'absolute_error': 41529539339.9496, 'name': 'MyDevice', 'regions': ({'absolute_error': 41529539339.9496, 'equations': ({'absolute_error': 4058933972.1342707, 'absolute_error_node': 395, 'name': 'ElectronContinuityEquation', 'relative_error': 5.614745629941707e-05, 'relative_error_node': 395}, {'absolute_error': 37470605367.81533, 'absolute_error_node': 54, 'name': 'HoleContinuityEquation', 'relative_error': 1.196693646627835e-06, 'relative_error_node': 54}, {'absolute_error': 9.034871114350305e-10, 'absolute_error_node': 44, 'name': 'PotentialEquation', 'relative_error': 7.163793991208748e-09, 'relative_error_node': 44}), 'name': 'MyRegion', 'relative_error': 5.7351313740036114e-05}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 5.7351313740036114e-05},), 'iteration': 5}, {'devices': ({'absolute_error': 511.9945306806117, 'name': 'MyDevice', 'regions': ({'absolute_error': 511.9945306806117, 'equations': ({'absolute_error': 173.53701033403905, 'absolute_error_node': 396, 'name': 'ElectronContinuityEquation', 'relative_error': 1.1033345189893055e-12, 'relative_error_node': 396}, {'absolute_error': 338.45752034657266, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 1.7511172519043503e-14, 'relative_error_node': 65}, {'absolute_error': 4.7800811827771683e-17, 'absolute_error_node': 314, 'name': 'PotentialEquation', 'relative_error': 1.679073820242726e-16, 'relative_error_node': 314}), 'name': 'MyRegion', 'relative_error': 1.1210135988903733e-12}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.1210135988903733e-12},), 'iteration': 6}), 'number_of_equations': 1485}
-{'absolute_error': 1.5563435204242954e+17, 'absolute_error_node': 428, 'name': 'ElectronContinuityEquation', 'relative_error': 0.794020539020446, 'relative_error_node': 428}
-{'absolute_error': 1.530210107638507e+17, 'absolute_error_node': 68, 'name': 'HoleContinuityEquation', 'relative_error': 0.7918463822081527, 'relative_error_node': 68}
+{'converged': True, 'iterations': ({'devices': ({'absolute_error': 3.086553628062789e+17, 'name': 'MyDevice', 'regions': ({'absolute_error': 3.086553628062789e+17, 'equations': ({'absolute_error': 1.5563435204242902e+17, 'absolute_error_node': 428, 'name': 'ElectronContinuityEquation', 'relative_error': 0.7940205390204462, 'relative_error_node': 428}, {'absolute_error': 1.530210107638499e+17, 'absolute_error_node': 68, 'name': 'HoleContinuityEquation', 'relative_error': 0.7918463822081532, 'relative_error_node': 68}, {'absolute_error': 0.04095424478373057, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.6389663516847635, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 2.224833272913363}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 2.224833272913363},), 'iteration': 0}, {'devices': ({'absolute_error': 5.921800387844776e+16, 'name': 'MyDevice', 'regions': ({'absolute_error': 5.921800387844776e+16, 'equations': ({'absolute_error': 3.123052656096222e+16, 'absolute_error_node': 406, 'name': 'ElectronContinuityEquation', 'relative_error': 0.6902198402054797, 'relative_error_node': 406}, {'absolute_error': 2.7987477317485536e+16, 'absolute_error_node': 87, 'name': 'HoleContinuityEquation', 'relative_error': 0.774748012804347, 'relative_error_node': 87}, {'absolute_error': 0.03076324067259818, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.32430914289253726, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 1.789276995902364}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.789276995902364},), 'iteration': 1}, {'devices': ({'absolute_error': 1.0444414241562892e+16, 'name': 'MyDevice', 'regions': ({'absolute_error': 1.0444414241562892e+16, 'equations': ({'absolute_error': 6114582654552964.0, 'absolute_error_node': 391, 'name': 'ElectronContinuityEquation', 'relative_error': 0.5124002988058822, 'relative_error_node': 391}, {'absolute_error': 4329831587009927.5, 'absolute_error_node': 98, 'name': 'HoleContinuityEquation', 'relative_error': 0.5033095367794621, 'relative_error_node': 98}, {'absolute_error': 0.025643698983790472, 'absolute_error_node': 65, 'name': 'PotentialEquation', 'relative_error': 0.19544988991563217, 'relative_error_node': 65}), 'name': 'MyRegion', 'relative_error': 1.2111597255009765}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.2111597255009765},), 'iteration': 2}, {'devices': ({'absolute_error': 713788538474493.2, 'name': 'MyDevice', 'regions': ({'absolute_error': 713788538474493.2, 'equations': ({'absolute_error': 33449662192325.383, 'absolute_error_node': 408, 'name': 'ElectronContinuityEquation', 'relative_error': 0.28449170819748265, 'relative_error_node': 408}, {'absolute_error': 680338876282167.9, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 0.07676589743833143, 'relative_error_node': 65}, {'absolute_error': 0.009165328848781353, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.0744299820890282, 'relative_error_node': 16}), 'name': 'MyRegion', 'relative_error': 0.4356875877248423}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 0.4356875877248423},), 'iteration': 3}, {'devices': ({'absolute_error': 546265772451472.2, 'name': 'MyDevice', 'regions': ({'absolute_error': 546265772451472.2, 'equations': ({'absolute_error': 63325300978308.53, 'absolute_error_node': 407, 'name': 'ElectronContinuityEquation', 'relative_error': 0.08786143440902681, 'relative_error_node': 407}, {'absolute_error': 482940471473163.6, 'absolute_error_node': 55, 'name': 'HoleContinuityEquation', 'relative_error': 0.0016961376058350424, 'relative_error_node': 55}, {'absolute_error': 3.0482667837007223e-05, 'absolute_error_node': 76, 'name': 'PotentialEquation', 'relative_error': 0.00021671151920394272, 'relative_error_node': 76}), 'name': 'MyRegion', 'relative_error': 0.0897742835340658}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 0.0897742835340658},), 'iteration': 4}, {'devices': ({'absolute_error': 41529539454.24972, 'name': 'MyDevice', 'regions': ({'absolute_error': 41529539454.24972, 'equations': ({'absolute_error': 4058933965.5644035, 'absolute_error_node': 395, 'name': 'ElectronContinuityEquation', 'relative_error': 5.614745629979686e-05, 'relative_error_node': 395}, {'absolute_error': 37470605488.68531, 'absolute_error_node': 54, 'name': 'HoleContinuityEquation', 'relative_error': 1.1966936462785364e-06, 'relative_error_node': 54}, {'absolute_error': 9.034871106433723e-10, 'absolute_error_node': 44, 'name': 'PotentialEquation', 'relative_error': 7.163793984931651e-09, 'relative_error_node': 44}), 'name': 'MyRegion', 'relative_error': 5.7351313740060326e-05}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 5.7351313740060326e-05},), 'iteration': 5}, {'devices': ({'absolute_error': 466.1524280307294, 'name': 'MyDevice', 'regions': ({'absolute_error': 466.1524280307294, 'equations': ({'absolute_error': 125.84237905826186, 'absolute_error_node': 396, 'name': 'ElectronContinuityEquation', 'relative_error': 1.1039645383906793e-12, 'relative_error_node': 396}, {'absolute_error': 340.31004897246754, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 1.6728441369404372e-14, 'relative_error_node': 65}, {'absolute_error': 4.7448537120335524e-17, 'absolute_error_node': 156, 'name': 'PotentialEquation', 'relative_error': 1.817623720066534e-16, 'relative_error_node': 156}), 'name': 'MyRegion', 'relative_error': 1.1208747421320904e-12}, {'absolute_error': 0.0, 'equations': (), 'name': 'air1', 'relative_error': 0.0}, {'absolute_error': 0.0, 'equations': (), 'name': 'air2', 'relative_error': 0.0}), 'relative_error': 1.1208747421320904e-12},), 'iteration': 6}), 'number_of_equations': 1485}
+{'absolute_error': 1.5563435204242902e+17, 'absolute_error_node': 428, 'name': 'ElectronContinuityEquation', 'relative_error': 0.7940205390204462, 'relative_error_node': 428}
+{'absolute_error': 1.530210107638499e+17, 'absolute_error_node': 68, 'name': 'HoleContinuityEquation', 'relative_error': 0.7918463822081532, 'relative_error_node': 68}
 {'absolute_error': 0.04095424478373057, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.6389663516847635, 'relative_error_node': 16}
-{'absolute_error': 3.123052656096367e+16, 'absolute_error_node': 406, 'name': 'ElectronContinuityEquation', 'relative_error': 0.6902198402054833, 'relative_error_node': 406}
-{'absolute_error': 2.798747731748501e+16, 'absolute_error_node': 87, 'name': 'HoleContinuityEquation', 'relative_error': 0.7747480128043487, 'relative_error_node': 87}
+{'absolute_error': 3.123052656096222e+16, 'absolute_error_node': 406, 'name': 'ElectronContinuityEquation', 'relative_error': 0.6902198402054797, 'relative_error_node': 406}
+{'absolute_error': 2.7987477317485536e+16, 'absolute_error_node': 87, 'name': 'HoleContinuityEquation', 'relative_error': 0.774748012804347, 'relative_error_node': 87}
 {'absolute_error': 0.03076324067259818, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.32430914289253726, 'relative_error_node': 16}
-{'absolute_error': 6114582654552954.0, 'absolute_error_node': 391, 'name': 'ElectronContinuityEquation', 'relative_error': 0.5124002988058757, 'relative_error_node': 391}
-{'absolute_error': 4329831587010083.0, 'absolute_error_node': 98, 'name': 'HoleContinuityEquation', 'relative_error': 0.5033095367794596, 'relative_error_node': 98}
-{'absolute_error': 0.025643698983790108, 'absolute_error_node': 65, 'name': 'PotentialEquation', 'relative_error': 0.19544988991562975, 'relative_error_node': 65}
-{'absolute_error': 33449662192930.81, 'absolute_error_node': 408, 'name': 'ElectronContinuityEquation', 'relative_error': 0.28449170819748115, 'relative_error_node': 408}
-{'absolute_error': 680338876281873.1, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 0.07676589743833492, 'relative_error_node': 65}
+{'absolute_error': 6114582654552964.0, 'absolute_error_node': 391, 'name': 'ElectronContinuityEquation', 'relative_error': 0.5124002988058822, 'relative_error_node': 391}
+{'absolute_error': 4329831587009927.5, 'absolute_error_node': 98, 'name': 'HoleContinuityEquation', 'relative_error': 0.5033095367794621, 'relative_error_node': 98}
+{'absolute_error': 0.025643698983790472, 'absolute_error_node': 65, 'name': 'PotentialEquation', 'relative_error': 0.19544988991563217, 'relative_error_node': 65}
+{'absolute_error': 33449662192325.383, 'absolute_error_node': 408, 'name': 'ElectronContinuityEquation', 'relative_error': 0.28449170819748265, 'relative_error_node': 408}
+{'absolute_error': 680338876282167.9, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 0.07676589743833143, 'relative_error_node': 65}
 {'absolute_error': 0.009165328848781353, 'absolute_error_node': 16, 'name': 'PotentialEquation', 'relative_error': 0.0744299820890282, 'relative_error_node': 16}
-{'absolute_error': 63325300978510.26, 'absolute_error_node': 407, 'name': 'ElectronContinuityEquation', 'relative_error': 0.08786143440902854, 'relative_error_node': 407}
-{'absolute_error': 482940471473099.0, 'absolute_error_node': 55, 'name': 'HoleContinuityEquation', 'relative_error': 0.0016961376058378572, 'relative_error_node': 55}
-{'absolute_error': 3.048266783700918e-05, 'absolute_error_node': 76, 'name': 'PotentialEquation', 'relative_error': 0.00021671151920395665, 'relative_error_node': 76}
-{'absolute_error': 4058933972.1342707, 'absolute_error_node': 395, 'name': 'ElectronContinuityEquation', 'relative_error': 5.614745629941707e-05, 'relative_error_node': 395}
-{'absolute_error': 37470605367.81533, 'absolute_error_node': 54, 'name': 'HoleContinuityEquation', 'relative_error': 1.196693646627835e-06, 'relative_error_node': 54}
-{'absolute_error': 9.034871114350305e-10, 'absolute_error_node': 44, 'name': 'PotentialEquation', 'relative_error': 7.163793991208748e-09, 'relative_error_node': 44}
-{'absolute_error': 173.53701033403905, 'absolute_error_node': 396, 'name': 'ElectronContinuityEquation', 'relative_error': 1.1033345189893055e-12, 'relative_error_node': 396}
-{'absolute_error': 338.45752034657266, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 1.7511172519043503e-14, 'relative_error_node': 65}
-{'absolute_error': 4.7800811827771683e-17, 'absolute_error_node': 314, 'name': 'PotentialEquation', 'relative_error': 1.679073820242726e-16, 'relative_error_node': 314}
+{'absolute_error': 63325300978308.53, 'absolute_error_node': 407, 'name': 'ElectronContinuityEquation', 'relative_error': 0.08786143440902681, 'relative_error_node': 407}
+{'absolute_error': 482940471473163.6, 'absolute_error_node': 55, 'name': 'HoleContinuityEquation', 'relative_error': 0.0016961376058350424, 'relative_error_node': 55}
+{'absolute_error': 3.0482667837007223e-05, 'absolute_error_node': 76, 'name': 'PotentialEquation', 'relative_error': 0.00021671151920394272, 'relative_error_node': 76}
+{'absolute_error': 4058933965.5644035, 'absolute_error_node': 395, 'name': 'ElectronContinuityEquation', 'relative_error': 5.614745629979686e-05, 'relative_error_node': 395}
+{'absolute_error': 37470605488.68531, 'absolute_error_node': 54, 'name': 'HoleContinuityEquation', 'relative_error': 1.1966936462785364e-06, 'relative_error_node': 54}
+{'absolute_error': 9.034871106433723e-10, 'absolute_error_node': 44, 'name': 'PotentialEquation', 'relative_error': 7.163793984931651e-09, 'relative_error_node': 44}
+{'absolute_error': 125.84237905826186, 'absolute_error_node': 396, 'name': 'ElectronContinuityEquation', 'relative_error': 1.1039645383906793e-12, 'relative_error_node': 396}
+{'absolute_error': 340.31004897246754, 'absolute_error_node': 65, 'name': 'HoleContinuityEquation', 'relative_error': 1.6728441369404372e-14, 'relative_error_node': 65}
+{'absolute_error': 4.7448537120335524e-17, 'absolute_error_node': 156, 'name': 'PotentialEquation', 'relative_error': 1.817623720066534e-16, 'relative_error_node': 156}

@@ -64,27 +64,27 @@ Iteration: 11
     Region: "Bulk"	RelError: 2.67497e-12	AbsError: 1.27532e-12
       Equation: "PotentialEquation"	RelError: 2.67497e-12	AbsError: 1.27532e-12
 Iteration: 12
-  Device: "diode2d"	RelError: 6.49158e-16	AbsError: 4.92835e-17
-    Region: "Bulk"	RelError: 6.49158e-16	AbsError: 4.92835e-17
-      Equation: "PotentialEquation"	RelError: 6.49158e-16	AbsError: 4.92835e-17
+  Device: "diode2d"	RelError: 5.13538e-16	AbsError: 5.00085e-17
+    Region: "Bulk"	RelError: 5.13538e-16	AbsError: 5.00085e-17
+      Equation: "PotentialEquation"	RelError: 5.13538e-16	AbsError: 5.00085e-17
 Warning: Replacing equation with equation of the same name.
 Region: Bulk, Equation: PotentialEquation, Variable: Potential
 number of equations 1503
 Iteration: 0
-  Device: "diode2d"	RelError: 5.01707e-13	AbsError: 1.02400e+04
-    Region: "Bulk"	RelError: 5.01707e-13	AbsError: 1.02400e+04
-      Equation: "ElectronContinuityEquation"	RelError: 1.01020e-13	AbsError: 5.12000e+03
-      Equation: "HoleContinuityEquation"	RelError: 4.00151e-13	AbsError: 5.12000e+03
-      Equation: "PotentialEquation"	RelError: 5.35997e-16	AbsError: 1.46978e-16
+  Device: "diode2d"	RelError: 2.16142e-13	AbsError: 1.02400e+04
+    Region: "Bulk"	RelError: 2.16142e-13	AbsError: 1.02400e+04
+      Equation: "ElectronContinuityEquation"	RelError: 1.16462e-13	AbsError: 5.12000e+03
+      Equation: "HoleContinuityEquation"	RelError: 9.90169e-14	AbsError: 5.12000e+03
+      Equation: "PotentialEquation"	RelError: 6.63703e-16	AbsError: 1.32915e-16
 number of equations 1503
 Iteration: 0
-  Device: "diode2d"	RelError: 5.42406e-13	AbsError: 2.46723e+02
-    Region: "Bulk"	RelError: 5.42406e-13	AbsError: 2.46723e+02
-      Equation: "ElectronContinuityEquation"	RelError: 4.28541e-14	AbsError: 1.09940e+02
-      Equation: "HoleContinuityEquation"	RelError: 4.98813e-13	AbsError: 1.36783e+02
-      Equation: "PotentialEquation"	RelError: 7.39031e-16	AbsError: 4.54518e-17
-top	0.0	-1.5082802349412224e-29	2.5764506804830946e-15	2.5764506804830796e-15
-bot	0.0	8.233701021169565e-15	8.642001928024695e-30	8.233701021169573e-15
+  Device: "diode2d"	RelError: 2.51479e-13	AbsError: 2.24144e+02
+    Region: "Bulk"	RelError: 2.51479e-13	AbsError: 2.24144e+02
+      Equation: "ElectronContinuityEquation"	RelError: 6.75580e-14	AbsError: 9.94452e+01
+      Equation: "HoleContinuityEquation"	RelError: 1.83423e-13	AbsError: 1.24699e+02
+      Equation: "PotentialEquation"	RelError: 4.97794e-16	AbsError: 4.17679e-17
+top	0.0	-1.4442735871215097e-29	2.5764506804830946e-15	2.57645068048308e-15
+bot	0.0	8.233701021169565e-15	5.193171641931203e-30	8.23370102116957e-15
 number of equations 1503
 Iteration: 0
   Device: "diode2d"	RelError: 1.44651e+01	AbsError: 2.06897e+17
@@ -123,13 +123,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 5.34495e-06	AbsError: 1.63957e+11
       Equation: "PotentialEquation"	RelError: 7.88509e-07	AbsError: 3.94592e-09
 Iteration: 6
-  Device: "diode2d"	RelError: 2.81295e-12	AbsError: 4.76239e+03
-    Region: "Bulk"	RelError: 2.81295e-12	AbsError: 4.76239e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.37840e-12	AbsError: 1.37231e+02
-      Equation: "HoleContinuityEquation"	RelError: 4.20936e-13	AbsError: 4.62516e+03
-      Equation: "PotentialEquation"	RelError: 1.36193e-14	AbsError: 9.30874e-17
-top	0.1	2.8471430854169884e-14	1.1229696963908259e-14	3.9701127818078145e-14
-bot	0.0	-2.9794042736173336e-14	-1.3893166873250138e-14	-4.368720960942347e-14
+  Device: "diode2d"	RelError: 2.68062e-12	AbsError: 4.74575e+03
+    Region: "Bulk"	RelError: 2.68062e-12	AbsError: 4.74575e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.37722e-12	AbsError: 1.38306e+02
+      Equation: "HoleContinuityEquation"	RelError: 2.91894e-13	AbsError: 4.60744e+03
+      Equation: "PotentialEquation"	RelError: 1.15110e-14	AbsError: 9.71362e-17
+top	0.1	2.847143085416986e-14	1.1229696963908259e-14	3.970112781807812e-14
+bot	0.0	-2.9794042736173336e-14	-1.3893166873250153e-14	-4.368720960942349e-14
 number of equations 1503
 Iteration: 0
   Device: "diode2d"	RelError: 1.33537e+02	AbsError: 2.21100e+17
@@ -168,13 +168,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 6.60013e-06	AbsError: 2.55369e+11
       Equation: "PotentialEquation"	RelError: 5.06560e-07	AbsError: 6.79897e-09
 Iteration: 6
-  Device: "diode2d"	RelError: 2.69236e-12	AbsError: 1.46964e+04
-    Region: "Bulk"	RelError: 2.69236e-12	AbsError: 1.46964e+04
-      Equation: "ElectronContinuityEquation"	RelError: 2.28557e-12	AbsError: 1.56281e+02
-      Equation: "HoleContinuityEquation"	RelError: 3.96109e-13	AbsError: 1.45401e+04
-      Equation: "PotentialEquation"	RelError: 1.06830e-14	AbsError: 4.29820e-16
-top	0.2	1.3148955030627626e-12	6.506001460378361e-13	1.9654956491005986e-12
-bot	0.0	-1.3234195538333557e-12	-6.423937617428198e-13	-1.9658133155761752e-12
+  Device: "diode2d"	RelError: 2.67589e-12	AbsError: 1.47888e+04
+    Region: "Bulk"	RelError: 2.67589e-12	AbsError: 1.47888e+04
+      Equation: "ElectronContinuityEquation"	RelError: 2.26642e-12	AbsError: 2.75557e+02
+      Equation: "HoleContinuityEquation"	RelError: 3.96548e-13	AbsError: 1.45132e+04
+      Equation: "PotentialEquation"	RelError: 1.29216e-14	AbsError: 4.26325e-16
+top	0.2	1.3148955030627447e-12	6.506001460378361e-13	1.965495649100581e-12
+bot	0.0	-1.3234195538333557e-12	-6.42393761742818e-13	-1.9658133155761736e-12
 number of equations 1503
 Iteration: 0
   Device: "diode2d"	RelError: 3.26908e+01	AbsError: 2.35498e+17
@@ -213,13 +213,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 5.70345e-06	AbsError: 1.71127e+11
       Equation: "PotentialEquation"	RelError: 2.55778e-05	AbsError: 5.44642e-09
 Iteration: 6
-  Device: "diode2d"	RelError: 2.64210e-12	AbsError: 5.85428e+03
-    Region: "Bulk"	RelError: 2.64210e-12	AbsError: 5.85428e+03
-      Equation: "ElectronContinuityEquation"	RelError: 2.14774e-12	AbsError: 1.56020e+02
-      Equation: "HoleContinuityEquation"	RelError: 3.28466e-13	AbsError: 5.69826e+03
-      Equation: "PotentialEquation"	RelError: 1.65892e-13	AbsError: 1.84260e-16
-top	0.30000000000000004	5.943699025250184e-11	2.911848630559921e-11	8.855547655810106e-11
-bot	0.0	-5.948264013779864e-11	-2.9071589335547553e-11	-8.85542294733462e-11
+  Device: "diode2d"	RelError: 2.52656e-12	AbsError: 5.82082e+03
+    Region: "Bulk"	RelError: 2.52656e-12	AbsError: 5.82082e+03
+      Equation: "ElectronContinuityEquation"	RelError: 2.14801e-12	AbsError: 1.18402e+02
+      Equation: "HoleContinuityEquation"	RelError: 3.17314e-13	AbsError: 5.70241e+03
+      Equation: "PotentialEquation"	RelError: 6.12328e-14	AbsError: 1.84138e-16
+top	0.30000000000000004	5.943699025250215e-11	2.911848630559921e-11	8.855547655810137e-11
+bot	0.0	-5.948264013779864e-11	-2.9071589335547656e-11	-8.85542294733463e-11
 number of equations 1503
 Iteration: 0
   Device: "diode2d"	RelError: 1.97379e+01	AbsError: 2.56181e+17
@@ -258,13 +258,13 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 3.69815e-06	AbsError: 1.40371e+11
       Equation: "PotentialEquation"	RelError: 2.40166e-05	AbsError: 2.67090e-09
 Iteration: 6
-  Device: "diode2d"	RelError: 2.72008e-12	AbsError: 2.10292e+03
-    Region: "Bulk"	RelError: 2.72008e-12	AbsError: 2.10292e+03
-      Equation: "ElectronContinuityEquation"	RelError: 1.96146e-12	AbsError: 1.61746e+02
-      Equation: "HoleContinuityEquation"	RelError: 1.22750e-13	AbsError: 1.94118e+03
-      Equation: "PotentialEquation"	RelError: 6.35862e-13	AbsError: 6.03409e-17
-top	0.4	2.681108684642326e-09	1.3131567415775556e-09	3.994265426219882e-09
-bot	0.0	-2.681490357313715e-09	-1.3127716307810564e-09	-3.994261988094772e-09
+  Device: "diode2d"	RelError: 2.48316e-12	AbsError: 1.90402e+03
+    Region: "Bulk"	RelError: 2.48316e-12	AbsError: 1.90402e+03
+      Equation: "ElectronContinuityEquation"	RelError: 1.96226e-12	AbsError: 1.33838e+02
+      Equation: "HoleContinuityEquation"	RelError: 1.27534e-13	AbsError: 1.77018e+03
+      Equation: "PotentialEquation"	RelError: 3.93367e-13	AbsError: 6.02172e-17
+top	0.4	2.681108684642332e-09	1.3131567415775556e-09	3.994265426219888e-09
+bot	0.0	-2.681490357313715e-09	-1.3127716307810562e-09	-3.994261988094772e-09
 number of equations 1503
 Iteration: 0
   Device: "diode2d"	RelError: 2.23497e+01	AbsError: 2.80770e+17
@@ -303,10 +303,10 @@ Iteration: 5
       Equation: "HoleContinuityEquation"	RelError: 3.16266e-06	AbsError: 1.24404e+11
       Equation: "PotentialEquation"	RelError: 7.19343e-08	AbsError: 2.33951e-09
 Iteration: 6
-  Device: "diode2d"	RelError: 1.51167e-12	AbsError: 1.88646e+03
-    Region: "Bulk"	RelError: 1.51167e-12	AbsError: 1.88646e+03
-      Equation: "ElectronContinuityEquation"	RelError: 1.42582e-12	AbsError: 1.38013e+02
-      Equation: "HoleContinuityEquation"	RelError: 8.49673e-14	AbsError: 1.74845e+03
-      Equation: "PotentialEquation"	RelError: 8.82793e-16	AbsError: 4.63992e-17
-top	0.5	1.2063168123917762e-07	5.912477938721464e-08	1.7975646062639226e-07
-bot	0.0	-1.2063493579394587e-07	-5.9121525346880436e-08	-1.797564611408263e-07
+  Device: "diode2d"	RelError: 1.51365e-12	AbsError: 1.85819e+03
+    Region: "Bulk"	RelError: 1.51365e-12	AbsError: 1.85819e+03
+      Equation: "ElectronContinuityEquation"	RelError: 1.42895e-12	AbsError: 1.28843e+02
+      Equation: "HoleContinuityEquation"	RelError: 8.37825e-14	AbsError: 1.72934e+03
+      Equation: "PotentialEquation"	RelError: 9.15471e-16	AbsError: 4.81168e-17
+top	0.5	1.206316812391777e-07	5.9124779235629816e-08	1.797564604748075e-07
+bot	0.0	-1.2063493579394587e-07	-5.912152534688039e-08	-1.7975646114082626e-07

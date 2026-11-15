@@ -52,44 +52,62 @@ Iteration: 0
       Equation: "PotentialEquation"	RelError: 2.46191e-06	AbsError: 2.46192e-16
   Circuit: 	RelError: 6.94198e-20	AbsError: 6.94198e-30
 Iteration: 1
-  Device: "MyDevice"	RelError: 2.59044e-08	AbsError: 1.24529e+01
-    Region: "MyRegion"	RelError: 2.59044e-08	AbsError: 1.24529e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.24529e-16	AbsError: 1.24529e+01
-      Equation: "PotentialEquation"	RelError: 2.59044e-08	AbsError: 2.59044e-18
-  Circuit: 	RelError: 4.64128e-07	AbsError: 4.64128e-17
+  Device: "MyDevice"	RelError: 2.47208e-08	AbsError: 1.24354e+01
+    Region: "MyRegion"	RelError: 2.47208e-08	AbsError: 1.24354e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.24354e-16	AbsError: 1.24354e+01
+      Equation: "PotentialEquation"	RelError: 2.47208e-08	AbsError: 2.47208e-18
+  Circuit: 	RelError: 4.11085e-07	AbsError: 4.11085e-17
 Iteration: 2
-  Device: "MyDevice"	RelError: 4.70178e-08	AbsError: 1.72702e+01
-    Region: "MyRegion"	RelError: 4.70178e-08	AbsError: 1.72702e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.72702e-16	AbsError: 1.72702e+01
-      Equation: "PotentialEquation"	RelError: 4.70178e-08	AbsError: 4.70179e-18
-  Circuit: 	RelError: 5.56954e-07	AbsError: 5.56954e-17
+  Device: "MyDevice"	RelError: 5.00837e-08	AbsError: 1.46217e+01
+    Region: "MyRegion"	RelError: 5.00837e-08	AbsError: 1.46217e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.46217e-16	AbsError: 1.46217e+01
+      Equation: "PotentialEquation"	RelError: 5.00837e-08	AbsError: 5.00839e-18
+  Circuit: 	RelError: 5.96736e-07	AbsError: 5.96736e-17
 Iteration: 3
-  Device: "MyDevice"	RelError: 2.47683e-08	AbsError: 1.48230e+01
-    Region: "MyRegion"	RelError: 2.47683e-08	AbsError: 1.48230e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.48230e-16	AbsError: 1.48230e+01
-      Equation: "PotentialEquation"	RelError: 2.47683e-08	AbsError: 2.47684e-18
+  Device: "MyDevice"	RelError: 2.70641e-08	AbsError: 1.48183e+01
+    Region: "MyRegion"	RelError: 2.70641e-08	AbsError: 1.48183e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.48183e-16	AbsError: 1.48183e+01
+      Equation: "PotentialEquation"	RelError: 2.70641e-08	AbsError: 2.70641e-18
+  Circuit: 	RelError: 2.65216e-07	AbsError: 2.65216e-17
+Iteration: 4
+  Device: "MyDevice"	RelError: 3.03980e-08	AbsError: 1.45430e+01
+    Region: "MyRegion"	RelError: 3.03980e-08	AbsError: 1.45430e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.45430e-16	AbsError: 1.45430e+01
+      Equation: "PotentialEquation"	RelError: 3.03980e-08	AbsError: 3.03981e-18
+  Circuit: 	RelError: 1.98912e-07	AbsError: 1.98912e-17
+Iteration: 5
+  Device: "MyDevice"	RelError: 2.69181e-08	AbsError: 1.58874e+01
+    Region: "MyRegion"	RelError: 2.69181e-08	AbsError: 1.58874e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.58874e-16	AbsError: 1.58874e+01
+      Equation: "PotentialEquation"	RelError: 2.69181e-08	AbsError: 2.69181e-18
+  Circuit: 	RelError: 1.06086e-07	AbsError: 1.06086e-17
+Iteration: 6
+  Device: "MyDevice"	RelError: 2.13784e-08	AbsError: 1.54296e+01
+    Region: "MyRegion"	RelError: 2.13784e-08	AbsError: 1.54296e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.54296e-16	AbsError: 1.54296e+01
+      Equation: "PotentialEquation"	RelError: 2.13784e-08	AbsError: 2.13785e-18
   Circuit: 	RelError: 9.28256e-08	AbsError: 9.28256e-18
 Contact: top
-Electron -1.85651e-16
+Electron 3.97824e-17
 Hole 0
-Total -1.85651e-16
+Total 3.97824e-17
 Contact: bot
-Electron -3.97824e-17
+Electron -1.98912e-16
 Hole 0
-Total -3.97824e-17
+Total -1.98912e-16
 number of equations 244
 Iteration: 0
-  Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.47092e+01
-    Region: "MyRegion"	RelError: 1.00000e+00	AbsError: 1.47092e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.47082e-16	AbsError: 1.47082e+01
+  Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.75827e+01
+    Region: "MyRegion"	RelError: 1.00000e+00	AbsError: 1.75827e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.75817e-16	AbsError: 1.75817e+01
       Equation: "PotentialEquation"	RelError: 1.00000e+00	AbsError: 1.00000e-03
   Circuit: 	RelError: 1.00000e+00	AbsError: 7.40000e-03
 Iteration: 1
-  Device: "MyDevice"	RelError: 1.78993e-14	AbsError: 1.91275e+01
-    Region: "MyRegion"	RelError: 1.78993e-14	AbsError: 1.91275e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.91275e-16	AbsError: 1.91275e+01
-      Equation: "PotentialEquation"	RelError: 1.77081e-14	AbsError: 7.42705e-18
-  Circuit: 	RelError: 1.96308e-15	AbsError: 1.25637e-17
+  Device: "MyDevice"	RelError: 1.86806e-14	AbsError: 2.14490e+01
+    Region: "MyRegion"	RelError: 1.86806e-14	AbsError: 2.14490e+01
+      Equation: "ElectronContinuityEquation"	RelError: 2.14490e-16	AbsError: 2.14490e+01
+      Equation: "PotentialEquation"	RelError: 1.84661e-14	AbsError: 6.90118e-18
+  Circuit: 	RelError: 2.13883e-15	AbsError: 1.36885e-17
 Contact: top
 Electron 0.0064
 Hole 0
@@ -100,32 +118,32 @@ Hole 0
 Total -0.0064
 number of equations 244
 Iteration: 0
-  Device: "MyDevice"	RelError: 2.24783e-14	AbsError: 1.58061e+01
-    Region: "MyRegion"	RelError: 2.24783e-14	AbsError: 1.58061e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.58061e-16	AbsError: 1.58061e+01
-      Equation: "PotentialEquation"	RelError: 2.23202e-14	AbsError: 6.74564e-18
-  Circuit: 	RelError: 2.49756e-16	AbsError: 1.59844e-18
+  Device: "MyDevice"	RelError: 1.57758e-14	AbsError: 1.26062e+01
+    Region: "MyRegion"	RelError: 1.57758e-14	AbsError: 1.26062e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.26062e-16	AbsError: 1.26062e+01
+      Equation: "PotentialEquation"	RelError: 1.56497e-14	AbsError: 6.81342e-18
+  Circuit: 	RelError: 3.21300e-15	AbsError: 2.05632e-17
 number of equations 244
 Iteration: 0
-  Device: "MyDevice"	RelError: 1.39464e-14	AbsError: 1.46708e+01
-    Region: "MyRegion"	RelError: 1.39464e-14	AbsError: 1.46708e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.46708e-16	AbsError: 1.46708e+01
-      Equation: "PotentialEquation"	RelError: 1.37997e-14	AbsError: 5.30064e-18
-  Circuit: 	RelError: 3.51901e-15	AbsError: 2.25216e-17
+  Device: "MyDevice"	RelError: 9.45513e-15	AbsError: 1.65171e+01
+    Region: "MyRegion"	RelError: 9.45513e-15	AbsError: 1.65171e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.65171e-16	AbsError: 1.65171e+01
+      Equation: "PotentialEquation"	RelError: 9.28996e-15	AbsError: 3.81259e-18
+  Circuit: 	RelError: 1.30682e-15	AbsError: 8.36363e-18
 number of equations 244
 Iteration: 0
-  Device: "MyDevice"	RelError: 1.12470e-14	AbsError: 1.62806e+01
-    Region: "MyRegion"	RelError: 1.12470e-14	AbsError: 1.62806e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.62806e-16	AbsError: 1.62806e+01
-      Equation: "PotentialEquation"	RelError: 1.10842e-14	AbsError: 4.55259e-18
-  Circuit: 	RelError: 1.39807e-14	AbsError: 8.94767e-17
+  Device: "MyDevice"	RelError: 9.10387e-15	AbsError: 1.67954e+01
+    Region: "MyRegion"	RelError: 9.10387e-15	AbsError: 1.67954e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.67954e-16	AbsError: 1.67954e+01
+      Equation: "PotentialEquation"	RelError: 8.93592e-15	AbsError: 3.61764e-18
+  Circuit: 	RelError: 3.78671e-15	AbsError: 2.42350e-17
 number of equations 244
 Iteration: 0
-  Device: "MyDevice"	RelError: 2.00860e-14	AbsError: 1.85404e+01
-    Region: "MyRegion"	RelError: 2.00860e-14	AbsError: 1.85404e+01
-      Equation: "ElectronContinuityEquation"	RelError: 1.85404e-16	AbsError: 1.85404e+01
-      Equation: "PotentialEquation"	RelError: 1.99006e-14	AbsError: 7.52704e-18
-  Circuit: 	RelError: 8.98267e-15	AbsError: 5.74891e-17
+  Device: "MyDevice"	RelError: 1.98863e-14	AbsError: 1.95419e+01
+    Region: "MyRegion"	RelError: 1.98863e-14	AbsError: 1.95419e+01
+      Equation: "ElectronContinuityEquation"	RelError: 1.95419e-16	AbsError: 1.95419e+01
+      Equation: "PotentialEquation"	RelError: 1.96909e-14	AbsError: 4.85487e-18
+  Circuit: 	RelError: 7.75936e-15	AbsError: 4.96599e-17
 Circuit output V1.I has equation 242.
 creating solution noise_V1.I_real with 2 nodes
 creating solution noise_V1.I_imag with 2 nodes
@@ -135,4 +153,4 @@ Device: MyDevice	Region: MyRegion	Creating: V1.I_PotentialEquation_real
 Device: MyDevice	Region: MyRegion	Creating: V1.I_PotentialEquation_imag
 Noise Iteration:
 number of equations 244
-9.547760076195751e-20
+9.547760076195748e-20
