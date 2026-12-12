@@ -509,6 +509,8 @@ Adding 160 triangles  with 0 duplicate removed
 Contact bot in region air with 334 nodes
 Contact top in region air with 162 nodes
 number of equations 8281
+Device "MyDevice" Region "air" has 4805 negative "ElementEdgeCouple" values in 4805 out of 15636 triangle elements with a minimum length of -5.23853e-31, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "MyDevice" Region "air signed total volume: 2494.6 unsigned total volume: 2494.6 total volume: 2494.6 signed_element_edge_couple: False
 Iteration: 0
   Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.00000e+00
     Region: "air"	RelError: 1.00000e+00	AbsError: 1.00000e+00
@@ -519,3 +521,6 @@ Iteration: 1
       Equation: "PotentialEquation"	RelError: 4.05923e-12	AbsError: 4.93663e-13
 3.350171660038572e-12
 -3.3501716600385716e-12
+Device "MyDevice" Region "m1" has 8 negative "ElementEdgeCouple" values in 8 out of 332 triangle elements with a minimum length of -3.95175e-33, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "MyDevice" Region "m1 signed total volume: 4.995 unsigned total volume: 4.995 total volume: 4.995 signed_element_edge_couple: False
+Device "MyDevice" Region "m2 signed total volume: 0.4 unsigned total volume: 0.4 total volume: 0.4 signed_element_edge_couple: False

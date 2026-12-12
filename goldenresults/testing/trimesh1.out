@@ -3,6 +3,7 @@ Adding 9 edges with 0 duplicates removed
 Adding 4 triangles  with 0 duplicate removed
 Contact bot in region MyRegion with 2 nodes
 Contact top in region MyRegion with 2 nodes
+Device "MyDevice" Region "MyRegion signed total volume: 2 unsigned total volume: 2 total volume: 2 signed_element_edge_couple: False
 NodeVolume
 2.50000e-01
 2.50000e-01

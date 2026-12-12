@@ -380,6 +380,12 @@ Contact: source, Equation: ElectronContinuityEquation
 Warning: Replacing Contact Equation with Contact Equation of the same name.
 Contact: source, Equation: HoleContinuityEquation
 number of equations 7353
+Device "mymos" Region "bulk" has 425 negative "ElementEdgeCouple" values in 425 out of 4352 triangle elements with a minimum length of -4.92885e-36, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "bulk signed total volume: 1e-08 unsigned total volume: 1e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mymos" Region "gate" has 27 negative "ElementEdgeCouple" values in 27 out of 220 triangle elements with a minimum length of -5.87777e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "gate signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mymos" Region "oxide" has 19 negative "ElementEdgeCouple" values in 19 out of 220 triangle elements with a minimum length of -2.93932e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "oxide signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 Iteration: 0
   Device: "mymos"	RelError: 2.45431e-14	AbsError: 2.86061e+05
     Region: "bulk"	RelError: 1.81216e-14	AbsError: 8.28159e+04

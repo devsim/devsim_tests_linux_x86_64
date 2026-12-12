@@ -51,6 +51,12 @@ bulk drain
 gate gate
 bulk source
 number of equations 2954
+Device "mos2d" Region "bulk" has 224 negative "ElementEdgeCouple" values in 224 out of 4255 triangle elements with a minimum length of -1.53492e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mos2d" Region "bulk signed total volume: 1e-08 unsigned total volume: 1.01508e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mos2d" Region "gate" has 1 negative "ElementEdgeCouple" values in 1 out of 57 triangle elements with a minimum length of -1.61418e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mos2d" Region "gate signed total volume: 1e-10 unsigned total volume: 1.00434e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mos2d" Region "oxide" has 130 negative "ElementEdgeCouple" values in 130 out of 1207 triangle elements with a minimum length of -2.70067e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mos2d" Region "oxide signed total volume: 1e-10 unsigned total volume: 1.02441e-10 total volume: 1e-10 signed_element_edge_couple: False
 Iteration: 0
   Device: "mos2d"	RelError: 3.00000e+00	AbsError: 2.62036e-01
     Region: "bulk"	RelError: 1.00000e+00	AbsError: 2.16506e-01

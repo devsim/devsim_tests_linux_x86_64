@@ -30,6 +30,12 @@ Contact bottom in region air with 1 nodes
 Adding interface air_left with 62, 62 nodes
 Adding interface air_right with 62, 62 nodes
 number of equations 4634
+Device "twowire" Region "air" has 91 negative "ElementEdgeCouple" values in 91 out of 7689 triangle elements with a minimum length of -0.0864687, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "twowire" Region "air signed total volume: 399.937 unsigned total volume: 400.496 total volume: 399.937 signed_element_edge_couple: False
+Device "twowire" Region "left" has 12 negative "ElementEdgeCouple" values in 12 out of 630 triangle elements with a minimum length of -0.000928005, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "twowire" Region "left signed total volume: 0.0313622 unsigned total volume: 0.0314144 total volume: 0.0313622 signed_element_edge_couple: False
+Device "twowire" Region "right" has 6 negative "ElementEdgeCouple" values in 6 out of 624 triangle elements with a minimum length of -0.000485078, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "twowire" Region "right signed total volume: 0.0313622 unsigned total volume: 0.0313878 total volume: 0.0313622 signed_element_edge_couple: False
 Iteration: 0
   Device: "twowire"	RelError: 3.00000e+00	AbsError: 9.59904e-03
     Region: "air"	RelError: 1.00000e+00	AbsError: 8.06505e-03

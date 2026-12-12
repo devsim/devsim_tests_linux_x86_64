@@ -34,8 +34,11 @@ Contact bot in region solution with 103 nodes
 Contact top in region solution with 98 nodes
 Adding interface dielectric_solution with 729, 729 nodes
 Adding interface dna_solution with 641, 641 nodes
+Device "disk" Region "dna signed total volume: 6.08567e-20 unsigned total volume: 6.79548e-20 total volume: 6.08567e-20 signed_element_edge_couple: False
 Volume dna 6.795481370253293e-20
+Device "disk" Region "dielectric signed total volume: 9.63456e-12 unsigned total volume: 1.15387e-11 total volume: 9.63456e-12 signed_element_edge_couple: False
 Volume dielectric 1.1538732309160452e-11
+Device "disk" Region "solution signed total volume: 3.92079e-11 unsigned total volume: 7.39925e-11 total volume: 3.92079e-11 signed_element_edge_couple: False
 Volume solution 7.3992452205857e-11
 number of equations 9940
 Iteration: 0

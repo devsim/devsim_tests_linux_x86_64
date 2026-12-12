@@ -94,6 +94,14 @@ Interface bulk_oxide bulk oxide has 9 node pairs
 Adding interface bulk_oxide with 9, 9 nodes
 Interface gate_oxide gate oxide has 11 node pairs
 Adding interface gate_oxide with 11, 11 nodes
+Device "mymos" Region "air" has 71 negative "ElementEdgeCouple" values in 71 out of 1544 triangle elements with a minimum length of -1.15889e-35, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "air signed total volume: 1.84404e-09 unsigned total volume: 1.84404e-09 total volume: 1.84404e-09 signed_element_edge_couple: False
+Device "mymos" Region "bulk" has 417 negative "ElementEdgeCouple" values in 417 out of 4352 triangle elements with a minimum length of -1.04411e-35, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "bulk signed total volume: 1e-08 unsigned total volume: 1e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mymos" Region "gate" has 30 negative "ElementEdgeCouple" values in 30 out of 220 triangle elements with a minimum length of -5.87777e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "gate signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
+Device "mymos" Region "oxide" has 23 negative "ElementEdgeCouple" values in 23 out of 220 triangle elements with a minimum length of -2.93932e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "oxide signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 bulk body
 bulk drain
 gate gate

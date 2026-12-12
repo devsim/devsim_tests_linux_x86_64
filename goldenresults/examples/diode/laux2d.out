@@ -77,6 +77,8 @@ Replacing Node Model topnodemodel:Potential in region Bulk of material Silicon
 Replacing Edge Model vdiff in region Bulk of material Silicon
 Replacing Edge Model vdiff:Potential@n0 in region Bulk of material Silicon
 Replacing Edge Model vdiff:Potential@n1 in region Bulk of material Silicon
+Device "diode2d" Region "Bulk" has 17 negative "ElementEdgeCouple" values in 17 out of 922 triangle elements with a minimum length of -1.39294e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "diode2d" Region "Bulk signed total volume: 1e-10 unsigned total volume: 1.00328e-10 total volume: 1e-10 signed_element_edge_couple: False
 0 ElectricField_x
 1 ElectricField_y
 2 ElectricField_x:Potential@en0

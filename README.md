@@ -13,23 +13,23 @@ source $HOME/.local/bin/env
 
 Trial run from a Python 3.15 environment:
 ```
-uv venv venv --python 3.15
+uv venv venv --python 3.15 --clear
 source ./venv/bin/activate
-uv pip install --target devsim_linux_2.12.0_abi3 devsim-2.12.0-cp39-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-uv pip install numpy mkl
-chmod u+x devsim_linux_2.12.0_abi3/devsim_data/testing/rundifftest.py
-bash travis_tests.sh 2.12.0_abi3
+uv pip install --target devsim_linux_2.13.0_abi3 devsim-2.13.0-cp39-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+uv pip install numpy mkl mpmath scipy
+chmod u+x devsim_linux_2.13.0_abi3/devsim_data/testing/rundifftest.py
+bash travis_tests.sh 2.13.0_abi3
 uv pip freeze > requirements.txt
 ```
 
 Trial run from a Python 3.15t environment:
 ```
-uv venv venvt --python 3.15t
+uv venv venvt --python 3.15t --clear
 source ./venvt/bin/activate
-uv pip install --target devsim_linux_2.12.0_abi3t devsim-2.12.0-cp315-abi3t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
-uv pip install numpy mkl
-chmod u+x devsim_linux_2.12.0_abi3t/devsim_data/testing/rundifftest.py
-bash travis_tests.sh 2.12.0_abi3t
+uv pip install --target devsim_linux_2.13.0_abi3t devsim-2.13.0-cp315-abi3t-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+uv pip install numpy mkl mpmath scipy
+chmod u+x devsim_linux_2.13.0_abi3t/devsim_data/testing/rundifftest.py
+bash travis_tests.sh 2.13.0_abi3t
 ```
 
 Note that numerical results are heavily dependent on the Intel MKL version so check the version saved in `requirements.txt` or `goldenresults/testing/info.out`.

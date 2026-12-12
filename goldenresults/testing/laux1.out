@@ -23,6 +23,7 @@ Not replacing built in Edge model unity
 Not replacing built in Node model x
 Not replacing built in Node model y
 Not replacing built in Node model z
+Device "MyDevice" Region "MyRegion signed total volume: 2 unsigned total volume: 2 total volume: 2 signed_element_edge_couple: False
 0	-0.5	0	-0.5
 0	-0.5	0	-0.5
 0	-0.5	0	-0.5

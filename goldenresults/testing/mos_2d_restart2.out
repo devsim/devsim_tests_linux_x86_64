@@ -182,6 +182,10 @@ Replacing Interface Node Model continuousPotential in interface gate_oxide of ma
 Replacing Interface Node Model continuousPotential:Potential@r0 in interface gate_oxide of material 
 Replacing Interface Node Model continuousPotential:Potential@r1 in interface gate_oxide of material 
 number of equations 7353
+Device "mymos" Region "bulk" has 425 negative "ElementEdgeCouple" values in 425 out of 4352 triangle elements with a minimum length of -4.92885e-36, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "bulk signed total volume: 1e-08 unsigned total volume: 1e-08 total volume: 1e-08 signed_element_edge_couple: False
+Device "mymos" Region "gate" has 27 negative "ElementEdgeCouple" values in 27 out of 220 triangle elements with a minimum length of -5.87777e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "gate signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 Device: mymos Region: gate  Contact: gate Contact Equation: ElectronContinuityEquation EDGE Model: gatenodeelectrons:Holes MISSING
 Device: mymos Region: gate  Contact: gate Contact Equation: ElectronContinuityEquation EDGE Model: gatenodeelectrons:Potential MISSING
 Device: mymos Region: gate  Contact: gate Contact Equation: HoleContinuityEquation EDGE Model: gatenodeholes:Electrons MISSING
@@ -255,6 +259,8 @@ Could not find a model by the name of NetDoping:Electrons, using 0.0
 Could not find a model by the name of Electrons:Holes, using 0.0
 Could not find a model by the name of NetDoping:Holes, using 0.0
 Device: mymos Region: gate Equation: PotentialEquation NODE Model: PotentialNodeCharge:Potential MISSING
+Device "mymos" Region "oxide" has 19 negative "ElementEdgeCouple" values in 19 out of 220 triangle elements with a minimum length of -2.93932e-37, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "mymos" Region "oxide signed total volume: 1e-10 unsigned total volume: 1e-10 total volume: 1e-10 signed_element_edge_couple: False
 Iteration: 0
   Device: "mymos"	RelError: 1.29377e-14	AbsError: 8.03389e+03
     Region: "bulk"	RelError: 1.19089e-14	AbsError: 4.41561e+03

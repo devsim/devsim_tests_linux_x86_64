@@ -1,0 +1,26 @@
+Device "geo0" Region "si signed total volume: 6.4e-10 unsigned total volume: 6.4e-10 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo1" Region "si" has 310 negative "ElementEdgeCouple" values in 310 out of 640 triangle elements with a minimum length of -2.39046e-07
+Device "geo1" Region "si signed total volume: 6.4e-10 unsigned total volume: 6.83006e-10 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo2" Region "si" has 401 negative "ElementEdgeCouple" values in 401 out of 640 triangle elements with a minimum length of -7.08058e-06
+Device "geo2" Region "si signed total volume: 6.4e-10 unsigned total volume: 1.20681e-09 total volume: 6.4e-10 signed_element_edge_couple: True
+Device "geo3" Region "si" has 385 negative "ElementEdgeCouple" values in 385 out of 640 triangle elements with a minimum length of -1.41838e-05
+Device "geo3" Region "si signed total volume: 6.4e-10 unsigned total volume: 1.18401e-09 total volume: 6.4e-10 signed_element_edge_couple: True
+
+Right-angle depletion widths at 0 / -1 / -2 V (um): 0.1334 / 0.2041 / 0.2563
+
+Table A
+
+| mesh | triangles | obtuse | max angle | neg couples int/bnd | neg volumes | sum V/A built-in | sum V/A signed | lin. residual built-in | lin. residual signed |
+|---|---|---|---|---|---|---|---|---|---|
+| right-angle | 640 | 0 | 90° | 0/0 | 0 | 1.0000 | 1.000000 | 6.5e-15 | 6.5e-15 |
+| jitter 0.05 s3 | 640 | 310 | 102° | 149/0 | 0 | 1.0000 | 1.000000 | 9.1e-15 | 8.8e-15 |
+| jitter 0.35 s3 | 640 | 401 | 168° | 180/2 | 5 | 1.0000 | 1.000000 | 5.5e-15 | 5.4e-15 |
+| jitter 0.35 s8 | 640 | 385 | 176° | 182/2 | 5 | 1.0000 | 1.000000 | 6.4e-15 | 6.4e-15 |
+
+Table B: width error vs right-angle mesh at 0 / -1 / -2 V (%)
+
+| mesh | built-in err % | signed err % | max Newton its (built-in / signed) | converged (built-in / signed) |
+|---|---|---|---|---|
+| jitter 0.05 s3 | +0.29 / +0.18 / +0.13 | +0.29 / +0.18 / +0.13 | 10 / 10 | yes / yes |
+| jitter 0.35 s3 | +1.57 / +0.54 / +0.40 | +1.57 / +0.54 / +0.40 | 11 / 11 | yes / yes |
+| jitter 0.35 s8 | -6.73 / -3.99 / -3.13 | -6.73 / -3.99 / -3.13 | 11 / 11 | yes / yes |

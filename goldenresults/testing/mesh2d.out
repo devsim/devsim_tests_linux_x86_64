@@ -46,3 +46,9 @@ Interface i0 r0 r1 has 11 node pairs
 Adding interface i0 with 11, 11 nodes
 Interface i1 r1 r2 has 11 node pairs
 Adding interface i1 with 11, 11 nodes
+Device "MyDevice" Region "gas1" has 1 negative "ElementEdgeCouple" values in 1 out of 20 triangle elements with a minimum length of -4.81507e-33, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "MyDevice" Region "gas1 signed total volume: 0.001 unsigned total volume: 0.001 total volume: 0.001 signed_element_edge_couple: False
+Device "MyDevice" Region "gas2 signed total volume: 0.001 unsigned total volume: 0.001 total volume: 0.001 signed_element_edge_couple: False
+Device "MyDevice" Region "r0 signed total volume: 0.5 unsigned total volume: 0.5 total volume: 0.5 signed_element_edge_couple: False
+Device "MyDevice" Region "r1 signed total volume: 0.1 unsigned total volume: 0.1 total volume: 0.1 signed_element_edge_couple: False
+Device "MyDevice" Region "r2 signed total volume: 0.4 unsigned total volume: 0.4 total volume: 0.4 signed_element_edge_couple: False

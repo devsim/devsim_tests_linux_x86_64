@@ -34,8 +34,14 @@ Contact bot in region solution with 25 nodes
 Contact top in region solution with 25 nodes
 Adding interface dielectric_solution with 119, 119 nodes
 Adding interface dna_solution with 440, 440 nodes
+Device "disk" Region "dna" has 416 negative "ElementEdgeCouple" values in 416 out of 20652 triangle elements with a minimum length of -1.12821e-09, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "disk" Region "dna signed total volume: 2e-13 unsigned total volume: 2.00525e-13 total volume: 2e-13 signed_element_edge_couple: False
 Volume dna 6.373529476563925e-20 2.0052545537930618e-13
+Device "disk" Region "dielectric" has 36 negative "ElementEdgeCouple" values in 36 out of 1597 triangle elements with a minimum length of -1.04921e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "disk" Region "dielectric signed total volume: 1.1e-08 unsigned total volume: 1.10357e-08 total volume: 1.1e-08 signed_element_edge_couple: False
 Volume dielectric 9.756678569823232e-12 1.103573397487795e-08
+Device "disk" Region "solution" has 430 negative "ElementEdgeCouple" values in 430 out of 20853 triangle elements with a minimum length of -1.06325e-06, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "disk" Region "solution signed total volume: 5.14998e-08 unsigned total volume: 5.16056e-08 total volume: 5.14998e-08 signed_element_edge_couple: False
 Volume solution 3.977731347627853e-11 5.1605626090018564e-08
 number of equations 44103
 Iteration: 0

@@ -15,6 +15,8 @@ Region Bulk has 501 nodes.
 Contact bot in region Bulk with 21 nodes
 Contact top in region Bulk with 20 nodes
 number of equations 501
+Device "diode2d" Region "Bulk" has 17 negative "ElementEdgeCouple" values in 17 out of 922 triangle elements with a minimum length of -1.39294e-07, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "diode2d" Region "Bulk signed total volume: 1e-10 unsigned total volume: 1.00328e-10 total volume: 1e-10 signed_element_edge_couple: False
 Iteration: 0
   Device: "diode2d"	RelError: 1.00000e+00	AbsError: 8.93836e-02
     Region: "Bulk"	RelError: 1.00000e+00	AbsError: 8.93836e-02

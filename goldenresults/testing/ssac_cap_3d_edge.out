@@ -7,6 +7,7 @@ Contact top in region bulk with 11 nodes
 creating solution dcop with 3 nodes
 number of equations 38
 creating solution dcop_prev with 3 nodes
+Device "test" Region "bulk signed total volume: 0.000216 unsigned total volume: 0.000216 total volume: 0.000216 signed_element_edge_couple: False
 Iteration: 0
   Device: "test"	RelError: 1.00000e+00	AbsError: 1.00000e+00
     Region: "bulk"	RelError: 1.00000e+00	AbsError: 1.00000e+00

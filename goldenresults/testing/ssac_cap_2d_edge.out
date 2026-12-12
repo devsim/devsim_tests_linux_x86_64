@@ -511,6 +511,8 @@ Contact top in region air with 162 nodes
 creating solution dcop with 3 nodes
 number of equations 8284
 creating solution dcop_prev with 3 nodes
+Device "MyDevice" Region "air" has 4805 negative "ElementEdgeCouple" values in 4805 out of 15636 triangle elements with a minimum length of -5.23853e-31, values converted to unsigned magnitudes. Set the parameter "signed_element_edge_couple" to "True" to preserve the sign
+Device "MyDevice" Region "air signed total volume: 2494.6 unsigned total volume: 2494.6 total volume: 2494.6 signed_element_edge_couple: False
 Iteration: 0
   Device: "MyDevice"	RelError: 1.00000e+00	AbsError: 1.00000e+00
     Region: "air"	RelError: 1.00000e+00	AbsError: 1.00000e+00

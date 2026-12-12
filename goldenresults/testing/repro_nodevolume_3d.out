@@ -1,0 +1,39 @@
+Physical group name bulk has 1 Tetrahedra.
+Physical group name bulk has 4 Triangles.
+Physical group name bulk has 6 Lines.
+Physical group name bulk has 4 Points.
+Physical group name top has 0 Tetrahedra.
+Physical group name top has 1 Triangles.
+Physical group name top has 3 Lines.
+Physical group name top has 3 Points.
+Device d has 4 coordinates with max index 4
+Region r has 4 nodes.
+Contact c in region r with 3 nodes
+Device "d" Region "r signed total volume: 0.117851 unsigned total volume: 0.117851 total volume: 0.117851 signed_element_edge_couple: True
+regular tetrahedron  circumcenter inside: True  exact V=0.117851 | devsim sum(NodeVolume)=0.117851 (x1.00) | unsigned model=0.117851 | signed model=0.117851
+Physical group name bulk has 1 Tetrahedra.
+Physical group name bulk has 4 Triangles.
+Physical group name bulk has 6 Lines.
+Physical group name bulk has 4 Points.
+Physical group name top has 0 Tetrahedra.
+Physical group name top has 1 Triangles.
+Physical group name top has 3 Lines.
+Physical group name top has 3 Points.
+Device d has 4 coordinates with max index 4
+Region r has 4 nodes.
+Contact c in region r with 3 nodes
+Device "d" Region "r signed total volume: 0.00833333 unsigned total volume: 1.66667 total volume: 0.00833333 signed_element_edge_couple: True
+flat cap, h=0.05     circumcenter inside: False exact V=0.00833333 | devsim sum(NodeVolume)=0.00833333 (x1.00) | unsigned model=1.66667 | signed model=0.00833333
+Physical group name bulk has 1 Tetrahedra.
+Physical group name bulk has 4 Triangles.
+Physical group name bulk has 6 Lines.
+Physical group name bulk has 4 Points.
+Physical group name top has 0 Tetrahedra.
+Physical group name top has 1 Triangles.
+Physical group name top has 3 Lines.
+Physical group name top has 3 Points.
+Device d has 4 coordinates with max index 4
+Region r has 4 nodes.
+Contact c in region r with 3 nodes
+Device "d" Region "r signed total volume: 0.0333333 unsigned total volume: 0.416667 total volume: 0.0333333 signed_element_edge_couple: True
+cap, h=0.2           circumcenter inside: False exact V=0.0333333 | devsim sum(NodeVolume)=0.0333333 (x1.00) | unsigned model=0.416667 | signed model=0.0333333

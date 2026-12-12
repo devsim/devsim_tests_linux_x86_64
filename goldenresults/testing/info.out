@@ -6,5 +6,5 @@
 "license"	"Apache License, Version 2.0"
 "math_libraries"	('libmkl_rt.so.3',)
 "mkl_version"	"Intel(R) oneAPI Math Kernel Library Version 2026.2-Product Build 20260915 for Intel(R) 64 architecture applications"
-"version"	"2.12.0"
+"version"	"2.13.0"
 "website"	"https://devsim.org"

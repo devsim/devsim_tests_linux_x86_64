@@ -1,7 +1,9 @@
-intel-cmplr-lib-ur==2026.2.0
-intel-openmp==2026.2.0
-mkl==2026.2.1
+intel-cmplr-lib-ur==2026.2.1
+intel-openmp==2026.2.1
+mkl==2026.2.2
+mpmath==1.4.1
 numpy==2.5.5
+scipy==1.18.1
 tbb==2023.2.0
 tcmlib==1.6.0
 umf==1.2.0
